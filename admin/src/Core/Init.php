@@ -378,6 +378,7 @@ class Init {
 			'MeuMouse\\Joinotify\\Integrations\\Resend',
 			'MeuMouse\\Joinotify\\Integrations\\AI_Messaging',
 			'MeuMouse\\Joinotify\\Integrations\\Flexify_Checkout',
+			'MeuMouse\\Joinotify\\Integrations\\Headpress',
 			'MeuMouse\\Joinotify\\Integrations\\Elementor',
 			'MeuMouse\\Joinotify\\Integrations\\Woocommerce',
 			'MeuMouse\\Joinotify\\Integrations\\Wpforms',

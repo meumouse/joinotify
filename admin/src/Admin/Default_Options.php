@@ -31,6 +31,7 @@ class Default_Options {
             'enable_elementor_integration' => 'yes',
             'enable_wpforms_integration' => 'yes',
             'enable_flexify_checkout_integration' => 'yes',
+            'enable_headpress_integration' => 'yes',
             'enable_wordpress_integration' => 'yes',
             'joinotify_default_country_code' => '55',
             'test_number_phone' => '',
