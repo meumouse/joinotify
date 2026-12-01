@@ -8,7 +8,7 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 
 ## [Unreleased]
 
-## [2.8.0] - 2026-11-27
+## [2.8.0] - 2026-11-30
 
 ### Added
 
