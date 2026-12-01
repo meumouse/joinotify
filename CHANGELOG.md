@@ -8,7 +8,7 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 
 ## [Unreleased]
 
-## [2.8.0] - 2026-11-27
+## [2.8.0] - 2026-11-30
 
 ### Added
 
@@ -19,6 +19,10 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 - The test message in Settings → Phones can send an approved template of the sender's WhatsApp account, with its variables and a preview
 - The test message warns when the recipient's 24-hour window is closed and offers to send a template instead
 - `Joinotify/WooCommerce/Order_Types` filter, which sets the order types the WooCommerce triggers and the cloud sync run for
+- Headpress integration, with workflow triggers for split payment orders, partial payments, balance reminders and payment links sent by WhatsApp
+- Headpress triggers for saved cards about to expire and for account security changes (password, email and new sign-in method)
+- Headpress marketing triggers for abandoned carts, wishlist products on sale or back in stock and review requests, which only fire with the customer's marketing opt-in
+- `{{ headpress_* }}` variables with the customer, the order balance, the payment link, the split parts, the saved card, the account change, the cart, the wishlist product and the review link
 
 ### Changed
 
