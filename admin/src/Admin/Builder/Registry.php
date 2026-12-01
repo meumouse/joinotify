@@ -825,6 +825,7 @@ class Registry {
 			'wordpress' => 'wordpress',
 			'woocommerce' => 'shopping-cart',
 			'flexify_checkout' => 'credit-card',
+			'headpress' => 'credit-card',
 			'elementor' => 'elementor',
 			'wpforms' => 'wpforms',
 		) );

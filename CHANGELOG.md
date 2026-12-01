@@ -50,6 +50,13 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 - The Telegram bot token and the Resend API key are no longer sent to the browser
 - Connecting through the Joinotify panel no longer sends the API key to the browser
 
+### Added
+
+- Headpress integration, with workflow triggers for split payment orders, partial payments, balance reminders and payment links sent by WhatsApp
+- Headpress triggers for saved cards about to expire and for account security changes (password, email and new sign-in method)
+- Headpress marketing triggers for abandoned carts, wishlist products on sale or back in stock and review requests, which only fire with the customer's marketing opt-in
+- `{{ headpress_* }}` variables with the customer, the order balance, the payment link, the split parts, the saved card, the account change, the cart, the wishlist product and the review link
+
 ## [2.7.2] - 2026-11-05
 
 ### Fixed
