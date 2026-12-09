@@ -5,6 +5,7 @@ namespace MeuMouse\Joinotify\Rest;
 use MeuMouse\Joinotify\Admin\Settings\Registry;
 use MeuMouse\Joinotify\Api\Cloud_Contacts;
 use MeuMouse\Joinotify\Api\Connect;
+use MeuMouse\Joinotify\Api\Webhooks;
 use MeuMouse\Joinotify\Core\Helpers;
 use WP_REST_Request;
 
@@ -78,14 +79,20 @@ class Cloud_Connect_Key extends Abstract_Route {
      * A key defined by `JOINOTIFY_CLOUD_API_TOKEN` is refused: the constant would
      * keep the site connected whatever is cleared here.
      *
+     * The webhook endpoint is removed first, while the key can still do it.
+     *
      * @since 2.3.0
-     * @version 2.8.0
+     * @version 2.8.1
      * @return \WP_REST_Response
      */
     protected function disconnect() {
         if ( Helpers::cloud_api_token_locked() ) {
             return $this->error_response( esc_html__( 'The API key of this site is defined in wp-config.php (JOINOTIFY_CLOUD_API_TOKEN) and can only be changed there.', 'joinotify' ) );
         }
+
+        // While the key still works: once it is gone the endpoint can no longer be
+        // removed, and the platform would keep delivering to a site that answers 401.
+        Webhooks::unregister();
 
         $settings = get_option( 'joinotify_settings', array() );
         $settings = is_array( $settings ) ? $settings : array();

@@ -32,6 +32,7 @@ class Rest_Controller extends Abstract_Rest_Controller {
         '\MeuMouse\Joinotify\Rest\Cloud_Connect_License',
         '\MeuMouse\Joinotify\Rest\Cloud_Connect_Finish',
         '\MeuMouse\Joinotify\Rest\Cloud_Webhook',
+        '\MeuMouse\Joinotify\Rest\Cloud_Webhook_Settings',
         '\MeuMouse\Joinotify\Rest\Debug_Logs',
         '\MeuMouse\Joinotify\Rest\Debug_Clear',
         '\MeuMouse\Joinotify\Rest\Debug_Download',

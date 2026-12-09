@@ -38,6 +38,7 @@ class Cloud_Connect_License extends Abstract_Route {
      * Handle the request.
      *
      * @since 2.3.1
+     * @version 2.8.1
      * @param WP_REST_Request $request REST request instance.
      * @return \WP_REST_Response
      */
@@ -59,6 +60,7 @@ class Cloud_Connect_License extends Abstract_Route {
             'phone_number_id' => $result['phone_number_id'],
             'account' => $result['account'],
             'sync_error' => $result['sync_error'],
+            'webhook_error' => $result['webhook_error'],
             'phones' => Registry::get_phone_state(),
         ) );
     }

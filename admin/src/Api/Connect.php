@@ -220,8 +220,10 @@ class Connect {
      * tickets and in every backup of this database, and none of those are places for
      * a sending credential.
      *
+     * Like the other ways of connecting, it registers the site for delivery reports.
+     *
      * @since 2.3.1
-     * @version 2.8.0
+     * @version 2.8.1
      * @return array|\WP_Error Stored credential summary, or the failure reason.
      */
     public static function connect_with_license() {
@@ -286,6 +288,9 @@ class Connect {
 
         self::remember_account( (string) ( $data['account']['name'] ?? '' ) );
 
+        // As with the other ways of connecting: reported, not fatal.
+        $webhook = Webhooks::register();
+
         return array(
             'token' => $credentials['token'],
             'waba_id' => $credentials['waba_id'],
@@ -293,6 +298,7 @@ class Connect {
             'account' => (string) ( $data['account']['name'] ?? '' ),
             'senders' => is_wp_error( $stored ) ? array() : $stored,
             'sync_error' => is_wp_error( $stored ) ? $stored->get_error_message() : '',
+            'webhook_error' => is_wp_error( $webhook ) ? $webhook->get_error_message() : '',
         );
     }
 
@@ -308,8 +314,11 @@ class Connect {
      * A key defined in `wp-config.php` (`JOINOTIFY_CLOUD_API_TOKEN`) cannot be
      * replaced from here: the constant would keep winning over what is stored.
      *
+     * A key that replaces another removes the webhook endpoint the previous key
+     * created, with that key, before registering this one.
+     *
      * @since 2.3.0
-     * @version 2.8.0
+     * @version 2.8.1
      * @param string $token | API key issued for this site (sk_live_...).
      * @return array|\WP_Error Stored credential summary, or the failure reason.
      */
@@ -327,6 +336,7 @@ class Connect {
         $settings = get_option( 'joinotify_settings', array() );
         $settings = is_array( $settings ) ? $settings : array();
         $previous = isset( $settings['whatsapp_cloud_api_token'] ) ? (string) $settings['whatsapp_cloud_api_token'] : '';
+        $previous_token = Helpers::cloud_api_token();
 
         self::write_token( $settings, $token );
 
@@ -337,6 +347,12 @@ class Connect {
             self::write_token( $settings, $previous );
 
             return $senders;
+        }
+
+        // The new key is in place before store_credentials() runs, so the endpoint
+        // the previous key created is removed here, with that key.
+        if ( Webhooks::is_registered() && '' !== $previous_token && $previous_token !== $token ) {
+            Webhooks::unregister( $previous_token );
         }
 
         $account_name = self::refresh_account_name();
@@ -473,12 +489,23 @@ class Connect {
      * alone when `JOINOTIFY_CLOUD_API_TOKEN` defines it: the constant wins anyway.
      * Listeners of `Joinotify/Cloud_Api/Connected` still get it in the clear.
      *
+     * When the key changes, the webhook endpoint of the previous key is removed
+     * first, with that key.
+     *
      * @since 2.3.0
-     * @version 2.6.0
+     * @version 2.8.1
      * @param array $credentials | Result of exchange().
      * @return void
      */
     protected static function store_credentials( $credentials ) {
+        $previous = Helpers::cloud_api_token();
+
+        // A new key does not see the endpoint the previous one created, so it
+        // could neither reuse nor remove it. It goes now, with the key that can.
+        if ( Webhooks::is_registered() && '' !== $previous && $previous !== (string) $credentials['token'] ) {
+            Webhooks::unregister( $previous );
+        }
+
         $settings = get_option( 'joinotify_settings', array() );
         $settings = is_array( $settings ) ? $settings : array();
 

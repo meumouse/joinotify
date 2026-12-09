@@ -147,6 +147,10 @@ Create it for your site on the Joinotify panel at https://app.joinotify.com, the
 
 No — that is a WhatsApp rule, not a plugin limitation. Outside a 24-hour window opened by the contact writing to you first, only Meta-approved message templates can be delivered. The builder lists your approved templates so you can pick one.
 
+= Why does the history not show whether a message was delivered or read? =
+
+Delivery and read reports reach your site through a webhook that the plugin sets up with your Joinotify account when you connect. It needs the site to be served from a public HTTPS address, so it does not work on a local or HTTP-only site. See the "Delivery reports" block of the Joinotify connection card in Settings → General: it says whether they are on, turns them on, sends a test event and turns them back on when the platform paused them after repeated failures.
+
 = Does it work without WooCommerce? =
 
 Yes. WooCommerce is one integration among several; WPForms, Elementor, Flexify Checkout and core WordPress user events all work on their own.

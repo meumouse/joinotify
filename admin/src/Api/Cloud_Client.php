@@ -105,17 +105,19 @@ class Cloud_Client {
      * Perform an authenticated request against the Cloud API.
      *
      * @since 1.4.8
-     * @version 2.5.0
+     * @version 2.8.1
      * @param string $method | HTTP method.
      * @param string $path | Path beginning with a slash (e.g. '/messages').
      * @param array|null $body | JSON body for write requests.
      * @param int $timeout | Request timeout in seconds.
      * @param array<string,string> $headers | Extra headers (e.g. an `Idempotency-Key`). They never
      *     replace the credential or the content type.
+     * @param string $token | Key to use instead of the stored one, e.g. the previous key while a
+     *     new one replaces it, to clean up what the old key created.
      * @return array|\WP_Error | Raw wp_remote_* response or WP_Error.
      */
-    public static function request( $method, $path, $body = null, $timeout = 30, $headers = array() ) {
-        $token = Helpers::cloud_api_token();
+    public static function request( $method, $path, $body = null, $timeout = 30, $headers = array(), $token = '' ) {
+        $token = '' !== (string) $token ? (string) $token : Helpers::cloud_api_token();
 
         if ( '' === $token ) {
             return new \WP_Error( 'joinotify_cloud_no_token', __( 'No WhatsApp Cloud API token is configured.', 'joinotify' ) );

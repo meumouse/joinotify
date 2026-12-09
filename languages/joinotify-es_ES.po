@@ -180,10 +180,21 @@ msgstr ""
 msgid "%1$s %2$s: %3$s"
 msgstr "%1$s %2$s: %3$s"
 
+#: admin/src/Integrations/Headpress.php:828
+#. translators: 1: comma-separated items, 2: last item
+msgid "%1$s and %2$s"
+msgstr ""
+
 #: admin/src/Admin/Queue/Registry.php:283
+#: admin/src/Integrations/Headpress.php:1280
 #. translators: 1: relative offset (e.g. "1 day(s)"), 2: time of day
 msgid "%1$s at %2$s"
 msgstr "%1$s en %2$s"
+
+#: admin/src/Integrations/Headpress.php:598
+#. translators: 1: card brand, 2: last four digits
+msgid "%1$s ending in %2$s"
+msgstr ""
 
 #: admin/src/Integrations/Deprecated_Integrations.php:153
 #: app/src/builder/actions/utils/deprecation.ts:25
@@ -194,6 +205,11 @@ msgid ""
 msgstr ""
 "%1$s está obsoleto y se eliminará en Joinotify %2$s. Los flujos de trabajo "
 "que lo usan siguen enviando hasta entonces; pásalos a WhatsApp."
+
+#: admin/src/Integrations/Headpress.php:797
+#. translators: 1: payment method, 2: amount
+msgid "%1$s of %2$s"
+msgstr ""
 
 #: admin/src/Rest/Builder_Test.php:180
 #. translators: 1: why the send failed, 2: the error returned by WhatsApp
@@ -285,7 +301,7 @@ msgid_plural "%d months"
 msgstr[0] "%d mes"
 msgstr[1] "%d meses"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:367
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:372
 msgid "%d number"
 msgid_plural "%d numbers"
 msgstr[0] "%d número"
@@ -300,7 +316,7 @@ msgstr[0] "%d número importado de tu cuenta de Joinotify."
 msgstr[1] "%d números importados de tu cuenta de Joinotify."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:100
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:259
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:264
 msgid "%d number imported."
 msgid_plural "%d numbers imported."
 msgstr[0] "%d número importado."
@@ -351,6 +367,11 @@ msgid_plural "%d years"
 msgstr[0] "%d año"
 msgstr[1] "%d años"
 
+#: admin/src/Integrations/Headpress.php:801
+#. translators: %s: payment part, e.g. "Pix of $10.00"
+msgid "%s (paid)"
+msgstr ""
+
 #: app/src/builder/actions/utils/validators.ts:48
 msgid "%s is required."
 msgstr "%s es obligatorio."
@@ -384,7 +405,7 @@ msgstr "%s/checkout/pay/order/12345"
 msgid "%s%%"
 msgstr "%s%%"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:390
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:395
 msgid "+%d more"
 msgstr "+%d más"
 
@@ -520,7 +541,7 @@ msgstr ""
 msgid "A choice field needs at least one option."
 msgstr "Un campo de elección necesita al menos una opción."
 
-#: admin/src/Admin/Builder/Registry.php:1587
+#: admin/src/Admin/Builder/Registry.php:1588
 msgid "A condition is missing its branches."
 msgstr "Falta una rama en una condición."
 
@@ -552,7 +573,11 @@ msgstr ""
 "Un campo de la respuesta JSON; usa puntos para campos anidados y posiciones "
 "de lista (body.items.0.id)"
 
-#: admin/src/Api/Cloud_Client.php:1417
+#: admin/src/Integrations/Headpress.php:756
+msgid "a Google account was linked to sign in"
+msgstr ""
+
+#: admin/src/Api/Cloud_Client.php:1419
 msgid "A message id is required."
 msgstr "Se requiere un ID de mensaje."
 
@@ -575,6 +600,10 @@ msgstr ""
 "Un identificador aleatorio generado en este sitio, más la clave API de "
 "Joinotify que ya usas para enviar mensajes. La dirección de tu sitio nunca "
 "se envía."
+
+#: admin/src/Integrations/Headpress.php:757
+msgid "a WhatsApp number was linked to sign in"
+msgstr ""
 
 #: admin/src/Integrations/Flexify_Checkout.php:161
 msgid "Abandoned cart is recovered"
@@ -601,10 +630,18 @@ msgstr "Cuenta conectada"
 msgid "Account created successfully."
 msgstr "Cuenta creada con éxito."
 
+#: admin/src/Integrations/Headpress.php:225
+msgid "Account email changed"
+msgstr ""
+
 #: app/src/components/fields/CloudConnectField.vue:180
 #: app/src/components/fields/JoinotifyApiKeyField.vue:209
 msgid "Account not connected"
 msgstr "Cuenta no conectada"
+
+#: admin/src/Integrations/Headpress.php:221
+msgid "Account password changed"
+msgstr ""
 
 #: admin/src/Otp_Login/Auth_Flow_Service.php:216
 msgid "Account registration is currently disabled."
@@ -641,13 +678,14 @@ msgstr "Activar acción de cupón de descuento"
 msgid "Activate plugin"
 msgstr "Activar plugin"
 
-#: admin/src/Api/Connect.php:231
+#: admin/src/Api/Connect.php:233
 msgid "Activate your license before connecting."
 msgstr "Activa tu licencia antes de conectar."
 
 #: app/src/components/builder/BuilderNavbar.vue:143
 #: app/src/components/workflows/WorkflowTableRow.vue:37
 #: app/src/composables/useWorkflows.ts:202
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:39
 msgid "Active"
 msgstr "Activo"
 
@@ -835,6 +873,10 @@ msgstr "Dirección"
 msgid "Address line 2"
 msgstr "Dirección (línea 2)"
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:227
+msgid "Address:"
+msgstr "Dirección:"
+
 #: admin/src/Cloud_Sync/Cloud_Sync.php:399
 msgid ""
 "Adds an unticked checkbox to the checkout, the sign-up forms and My "
@@ -876,7 +918,7 @@ msgstr ""
 #: admin/src/Builder/Actions.php:127
 #: admin/src/Integrations/Integrations_Base.php:132
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:346
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:495
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:508
 msgid "Advanced"
 msgstr "Avanzado"
 
@@ -1027,6 +1069,10 @@ msgstr ""
 "Permite comprobar metadatos específicos del usuario que solicitó el "
 "restablecimiento de la contraseña."
 
+#: admin/src/Integrations/Headpress.php:667
+msgid "Allows checking specific metadata of the customer."
+msgstr ""
+
 #: admin/src/Integrations/Elementor.php:156
 #: admin/src/Integrations/Flexify_Checkout.php:376
 msgid ""
@@ -1069,6 +1115,7 @@ msgstr "Permite verificar la forma de entrega del pedido."
 msgid "Allows checking the order status."
 msgstr "Permite verificar el estado del pedido."
 
+#: admin/src/Integrations/Headpress.php:658
 #: admin/src/Integrations/Woocommerce.php:2059
 msgid "Allows checking the order total."
 msgstr "Permite comprobar el total del pedido."
@@ -1130,6 +1177,20 @@ msgstr "ya en la base (omitido)"
 #: app/src/builder/actions/settings/TimeDelaySettings.vue:134
 msgid "Amount"
 msgstr "Cantidad"
+
+#: admin/src/Integrations/Headpress.php:450
+msgid "Amount already paid on the order."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:453
+msgid "Amount of the last part paid."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:457
+msgid ""
+"Amount of the payment link (the whole balance when the link has no fixed "
+"amount)."
+msgstr ""
 
 #: admin/src/Otp_Login/Auth_Flow_Service.php:237
 msgid "An account is already registered with this email address."
@@ -1207,8 +1268,8 @@ msgstr "Cliente de API no inicializado."
 
 #: admin/src/Integrations/Resend.php:153
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:89
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:361
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:461
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:366
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:466
 msgid "API key"
 msgstr "Clave de API"
 
@@ -1474,6 +1535,14 @@ msgstr "Volver a WhatsApp"
 msgid "Bahrain"
 msgstr "Baréin"
 
+#: admin/src/Integrations/Headpress.php:209
+msgid "Balance reminder"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:451
+msgid "Balance still due on the order."
+msgstr ""
+
 #: admin/src/Validations/Country_Codes.php:204
 msgid "Bangladesh"
 msgstr "Bangladés"
@@ -1660,7 +1729,7 @@ msgid "Burundi"
 msgstr "Burundi"
 
 #: admin/src/Integrations/Whatsapp.php:190
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:514
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:527
 msgid ""
 "Business account that owns the message templates. Filled in when you "
 "connect."
@@ -1731,7 +1800,7 @@ msgstr "Canadá"
 #: app/src/pages/contacts/components/MergeModal.vue:131
 #: app/src/pages/contacts/components/TagFormModal.vue:107
 #: app/src/pages/queue/QueuePage.vue:371
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:563
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:576
 #: app/src/pages/settings/components/cards/PhoneActions.vue:532
 #: app/src/pages/settings/components/modals/BuilderVariableModal.vue:255
 msgid "Cancel"
@@ -1782,6 +1851,10 @@ msgstr "Tarjeta"
 msgid "Cart abandoned"
 msgstr "Carrito abandonado"
 
+#: admin/src/Integrations/Headpress.php:233
+msgid "Cart abandoned (marketing)"
+msgstr ""
+
 #: admin/src/Integrations/Flexify_Checkout.php:371
 msgid "Cart items"
 msgstr "Artículos del carrito"
@@ -1793,6 +1866,10 @@ msgstr "Carrito recuperado"
 #: admin/src/Integrations/Flexify_Checkout.php:367
 msgid "Cart total"
 msgstr "Total del carrito"
+
+#: admin/src/Integrations/Headpress.php:471
+msgid "Cart total."
+msgstr ""
 
 #: app/src/builder/actions/settings/WhatsappAiMessageSettings.vue:37
 msgid "Casual"
@@ -2072,7 +2149,7 @@ msgstr "Cerrar panel"
 msgid "Close setup"
 msgstr "Cerrar configuración"
 
-#: admin/src/Admin/Builder/Registry.php:1718
+#: admin/src/Admin/Builder/Registry.php:1719
 msgid "Closed"
 msgstr "Cerrada"
 
@@ -2209,7 +2286,7 @@ msgstr "Configura el cupón de WooCommerce generado por esta acción."
 #: app/src/components/fields/JoinotifyApiKeyField.vue:177
 #: app/src/components/modals/ConfirmDialog.vue:40
 #: app/src/components/workflows/ConfirmActionModal.vue:16
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:555
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:568
 #: app/src/pages/workflows/WorkflowsPage.vue:91
 msgid "Confirm"
 msgstr "Confirmar"
@@ -2220,11 +2297,11 @@ msgstr "Confirmación"
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:233
 #: app/src/pages/onboarding/components/steps/ConnectStep.vue:127
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:476
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:481
 msgid "Connect"
 msgstr "Conectar"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:420
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:425
 msgid "Connect again"
 msgstr "Volver a conectar"
 
@@ -2233,7 +2310,7 @@ msgid "Connect in Settings → General"
 msgstr "Conectar en Configuraciones → General"
 
 #: app/src/pages/contacts/components/ConnectionState.vue:28
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:347
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:352
 msgid "Connect this site to Joinotify"
 msgstr "Conecta este sitio a Joinotify"
 
@@ -2255,7 +2332,7 @@ msgid "Connect to Joinotify"
 msgstr "Conectar a Joinotify"
 
 #: app/src/pages/contacts/components/ConnectionState.vue:64
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:402
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:407
 msgid "Connect with Joinotify"
 msgstr "Conectar con Joinotify"
 
@@ -2277,7 +2354,7 @@ msgstr ""
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:192
 #: app/src/pages/onboarding/components/steps/ConnectStep.vue:95
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:80
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:85
 #: app/src/pages/settings/components/cards/PhoneActions.vue:90
 #: app/src/pages/settings/components/cards/PhoneSenderList.vue:118
 msgid "Connected"
@@ -2294,7 +2371,7 @@ msgstr ""
 "de este sitio antes de que presiones Conectar."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:245
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:484
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:489
 msgid ""
 "Connecting sends your key and this site’s address to %s so it can register "
 "the site and list your WhatsApp numbers."
@@ -2312,7 +2389,7 @@ msgstr "Conectando WooCommerce, WPForms, Elementor y las otras integraciones"
 msgid "Connecting…"
 msgstr "Conectando…"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:77
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:82
 msgid "Connection needs attention"
 msgstr "La conexión necesita atención"
 
@@ -2399,7 +2476,7 @@ msgstr "Contactos que coinciden"
 msgid "contains"
 msgstr "contiene"
 
-#: admin/src/Admin/Builder/Registry.php:1681
+#: admin/src/Admin/Builder/Registry.php:1682
 msgid "Contains"
 msgstr "Contiene"
 
@@ -2470,7 +2547,7 @@ msgstr "No se pudo completar la operación."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:87
 #: app/src/pages/onboarding/components/steps/ConnectStep.vue:68
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:250
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:255
 msgid "Could not connect with that key."
 msgstr "No se pudo conectar con esa clave."
 
@@ -2488,7 +2565,7 @@ msgid "Could not delete the selected records."
 msgstr "No se pudo eliminar los registros seleccionados."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:132
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:289
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:294
 msgid "Could not disconnect."
 msgstr "No se pudo desconectar."
 
@@ -2524,7 +2601,7 @@ msgid "Could not find the variable to remove."
 msgstr "No se pudo encontrar la variable para eliminar."
 
 #: app/src/components/fields/CloudConnectField.vue:123
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:208
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:213
 msgid "Could not finish the connection."
 msgstr "No se pudo finalizar la conexión."
 
@@ -2536,7 +2613,7 @@ msgstr "No se pudo finalizar la configuración."
 msgid "Could not import the settings."
 msgstr "No se pudieron importar los ajustes."
 
-#: admin/src/Api/Cloud_Client.php:1372
+#: admin/src/Api/Cloud_Client.php:1374
 msgid "Could not list the connected numbers."
 msgstr "No se pudo listar los números conectados."
 
@@ -2602,7 +2679,7 @@ msgstr ""
 "No se pudo acceder a la plataforma Joinotify. Verifica tu conexión y vuelve "
 "a intentarlo."
 
-#: admin/src/Api/Cloud_Client.php:1329
+#: admin/src/Api/Cloud_Client.php:1331
 msgid "Could not read the Joinotify account data."
 msgstr "No se pudieron leer los datos de la cuenta de Joinotify."
 
@@ -2700,7 +2777,7 @@ msgid "Could not send the test template message."
 msgstr "No se pudo enviar el mensaje de plantilla de prueba."
 
 #: app/src/components/fields/CloudConnectField.vue:88
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:175
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:180
 msgid "Could not start the connection."
 msgstr "No se pudo iniciar la conexión."
 
@@ -2716,6 +2793,10 @@ msgstr "No se pudieron sincronizar tus números."
 #: app/src/pages/settings/SettingsPage.vue:597
 msgid "Could not update the connection."
 msgstr "No se pudo actualizar la conexión."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:159
+msgid "Could not update the delivery reports."
+msgstr "No se pudieron actualizar los informes de entrega."
 
 #: app/src/composables/useWorkflows.ts:383
 #: app/src/composables/useWorkflows.ts:391
@@ -2966,6 +3047,10 @@ msgstr "Número de iteración actual, comenzando en 1."
 msgid "Current loop item file"
 msgstr "Archivo del ítem actual del bucle"
 
+#: admin/src/Integrations/Headpress.php:477
+msgid "Current price of the saved product."
+msgstr ""
+
 #: app/src/pages/settings/components/modals/IntegrationModalBlock.vue:59
 msgid "Custom block not available."
 msgstr "Bloque personalizado no disponible."
@@ -3033,6 +3118,24 @@ msgstr "Cuenta de cliente creada"
 msgid "Customer email"
 msgstr "Correo electrónico del cliente"
 
+#: admin/src/Integrations/Headpress.php:445
+msgid "Customer email."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:442
+msgid "Customer first name."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:443
+msgid "Customer full name."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:444
+msgid ""
+"Customer WhatsApp number in international format (digits only), to use as "
+"the recipient."
+msgstr ""
+
 #: admin/src/Validations/Country_Codes.php:135
 msgid "Cyprus"
 msgstr "Chipre"
@@ -3077,6 +3180,14 @@ msgstr "Fecha"
 #: app/src/pages/contacts/labels.ts:146
 msgid "Date and time"
 msgstr "Fecha y hora"
+
+#: admin/src/Integrations/Headpress.php:466
+msgid "Date and time of the change."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:458
+msgid "Date and time the payment link expires."
+msgstr ""
 
 #: admin/src/Core/Helpers.php:40
 msgid "day"
@@ -3143,7 +3254,7 @@ msgid "Default country code"
 msgstr "Código predeterminado del país"
 
 #: admin/src/Integrations/Whatsapp.php:181
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:500
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:513
 msgid ""
 "Default origin for messages. Filled in when you connect; change it only to "
 "send from a different number by default."
@@ -3257,7 +3368,24 @@ msgstr "Entregado el"
 msgid "Delivery channel"
 msgstr "Canal de entrega"
 
-#: admin/src/Api/Webhooks.php:119
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:185
+msgid "Delivery reports"
+msgstr "Informes de entrega"
+
+#: admin/src/Rest/Cloud_Webhook_Settings.php:74
+msgid "Delivery reports are back on."
+msgstr "Los informes de entrega vuelven a estar activos."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:215
+msgid "Delivery reports are not set up for this site yet."
+msgstr "Los informes de entrega aún no están configurados en este sitio."
+
+#: admin/src/Rest/Cloud_Webhook_Settings.php:69
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:168
+msgid "Delivery reports are on."
+msgstr "Los informes de entrega están activos."
+
+#: admin/src/Api/Webhooks.php:179
 msgid ""
 "Delivery reports need a public HTTPS address. This site is served over "
 "HTTP, so the webhook cannot be registered."
@@ -3265,7 +3393,7 @@ msgstr ""
 "Los informes de entrega necesitan una dirección HTTPS pública. Este sitio "
 "se sirve a través de HTTP, por lo que el webhook no se puede registrar."
 
-#: admin/src/Api/Webhooks.php:129
+#: admin/src/Api/Webhooks.php:189
 msgid ""
 "Delivery reports need a publicly reachable address. Local and private hosts "
 "cannot receive them."
@@ -3400,11 +3528,11 @@ msgid "Discard the pending retry of the selected messages"
 msgstr "Descartar el reintento pendiente de los mensajes seleccionados"
 
 #: app/src/components/fields/CloudConnectField.vue:215
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:547
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:560
 msgid "Disconnect"
 msgstr "Desconectar"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:540
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:553
 msgid "Disconnect this site"
 msgstr "Desconectar este sitio"
 
@@ -3471,7 +3599,7 @@ msgid "Document"
 msgstr "Documento"
 
 #: admin/src/Admin/Onboarding/Registry.php:122
-#: admin/src/Core/Init.php:564
+#: admin/src/Core/Init.php:565
 #: app/src/pages/onboarding/components/steps/DocsStep.vue:34
 msgid "Documentation"
 msgstr "Documentación"
@@ -3486,7 +3614,7 @@ msgstr "Doe"
 msgid "does not contain"
 msgstr "no contiene"
 
-#: admin/src/Admin/Builder/Registry.php:1682
+#: admin/src/Admin/Builder/Registry.php:1683
 msgid "Does not contain"
 msgstr "No contiene"
 
@@ -3709,7 +3837,7 @@ msgstr "Ecuador"
 #: app/src/pages/contacts/tabs/AudiencesTab.vue:181
 #: app/src/pages/contacts/tabs/FieldsTagsTab.vue:173
 #: app/src/pages/contacts/tabs/FieldsTagsTab.vue:222
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:531
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:544
 #: app/src/pages/settings/components/sections/BuilderSettingsSection.vue:121
 msgid "Edit"
 msgstr "Editar"
@@ -4347,6 +4475,59 @@ msgstr ""
 msgid "Finland"
 msgstr "Finlandia"
 
+#: admin/src/Integrations/Headpress.php:234
+msgid ""
+"Fires for a captured cart that was not bought, only when the shopper "
+"accepted marketing messages and did not opt out since."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:238
+#: admin/src/Integrations/Headpress.php:242
+msgid ""
+"Fires once per customer who saved the product and accepted marketing "
+"messages."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:218
+msgid "Fires once per saved card, when it expires within 30 days."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:222
+msgid "Fires when a customer changes or resets the account password."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:226
+msgid "Fires when a customer changes the account email."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:206
+msgid "Fires when a part of an order is paid and a balance is still due."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:230
+msgid "Fires when a WhatsApp number or a Google account is linked to sign in."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:202
+msgid "Fires when an order is placed to be paid in parts (split payments)."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:246
+msgid ""
+"Fires when Headpress asks for the review of a completed order, only with a "
+"marketing opt-in."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:210
+msgid ""
+"Fires when Headpress reminds the customer of the balance still due on an "
+"order."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:214
+msgid "Fires when the store sends a payment link through the WhatsApp channel."
+msgstr ""
+
 #: app/src/components/workflows/PaginationControls.vue:45
 msgid "First"
 msgstr "Primero"
@@ -4379,7 +4560,7 @@ msgstr "Ajustar"
 msgid "Fit view"
 msgstr "Vista ajustada"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:428
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:433
 msgid "Fix on the panel"
 msgstr "Corregir en el panel"
 
@@ -4600,7 +4781,7 @@ msgid "Germany"
 msgstr "Alemania"
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:241
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:486
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:491
 msgid "Get a key on the Joinotify panel"
 msgstr "Obtén una clave en el panel de Joinotify"
 
@@ -4656,11 +4837,21 @@ msgstr "Ir a Plugins"
 msgid "Go to settings"
 msgstr "Ir a la configuración"
 
+#: admin/src/Integrations/Headpress.php:470
+#: admin/src/Integrations/Headpress.php:475
+#: admin/src/Integrations/Headpress.php:481
+msgid "Gold ring"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:469
+msgid "Gold ring and Silver necklace"
+msgstr ""
+
 #: app/src/pages/builder/BuilderPage.vue:1570
 msgid "Got it"
 msgstr "Entendido"
 
-#: admin/src/Admin/Builder/Registry.php:1685
+#: admin/src/Admin/Builder/Registry.php:1686
 msgid "Greater than"
 msgstr "Mayor que"
 
@@ -4744,6 +4935,11 @@ msgstr "Vídeo del encabezado"
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:199
 msgid "Headers"
 msgstr "Encabezados"
+
+#: admin/src/Integrations/Headpress.php:175
+#: admin/src/Integrations/Headpress.php:272
+msgid "Headpress"
+msgstr ""
 
 #: admin/src/Integrations/Elementor_Forms.php:137
 msgid "Hello {{ field_id=[FIELD_ID] }}!"
@@ -4829,6 +5025,10 @@ msgstr ""
 "Qué tan creativas son las respuestas, de 0 (predecible) a 1 (variado). Las "
 "acciones pueden anularlo."
 
+#: admin/src/Integrations/Headpress.php:455
+msgid "How many parts the order is split into."
+msgstr ""
+
 #: admin/src/Admin/Settings/Registry.php:149
 msgid ""
 "How many times a failed message is retried before it is given up on. Choose "
@@ -4887,7 +5087,7 @@ msgstr "Hungría"
 msgid "I already did"
 msgstr "Ya lo hice"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:413
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:418
 msgid "I already have an API key"
 msgstr "Ya tengo una clave de API"
 
@@ -5000,7 +5200,7 @@ msgstr "Importar flujo de trabajo"
 msgid "Imported"
 msgstr "Importado"
 
-#: admin/src/Admin/Builder/Registry.php:1284
+#: admin/src/Admin/Builder/Registry.php:1285
 #. translators: %s: random number appended to the imported automation name
 msgid "Imported automation #%s"
 msgstr "Automatización importada #%s"
@@ -5245,11 +5445,11 @@ msgstr "es antes de"
 msgid "is empty"
 msgstr "está vacío"
 
-#: admin/src/Admin/Builder/Registry.php:1683
+#: admin/src/Admin/Builder/Registry.php:1684
 msgid "Is empty"
 msgstr "Está vacío"
 
-#: admin/src/Admin/Builder/Registry.php:1679
+#: admin/src/Admin/Builder/Registry.php:1680
 msgid "Is equal to"
 msgstr "Es igual a"
 
@@ -5280,11 +5480,11 @@ msgstr "no es ninguno de"
 msgid "is not"
 msgstr "no es"
 
-#: admin/src/Admin/Builder/Registry.php:1684
+#: admin/src/Admin/Builder/Registry.php:1685
 msgid "Is not empty"
 msgstr "No está vacío"
 
-#: admin/src/Admin/Builder/Registry.php:1680
+#: admin/src/Admin/Builder/Registry.php:1681
 msgid "Is not equal to"
 msgstr "No es igual a"
 
@@ -5352,11 +5552,16 @@ msgid "Japan"
 msgstr "Japón"
 
 #: admin/src/Integrations/Flexify_Checkout.php:300
+#: admin/src/Integrations/Headpress.php:442
 #: admin/src/Integrations/Woocommerce.php:757
 #: admin/src/Integrations/Woocommerce.php:1033
 #: admin/src/Integrations/Wordpress.php:167
 msgid "John"
 msgstr "Juan"
+
+#: admin/src/Integrations/Headpress.php:443
+msgid "John Smith"
+msgstr ""
 
 #: admin/src/Integrations/Flexify_Checkout.php:324
 msgid "johndoe@email.com"
@@ -5386,7 +5591,7 @@ msgid "Joinotify – Notifications & Marketing Automation"
 msgstr "Joinotify – Notificaciones y automatización de marketing"
 
 #: admin/src/Integrations/Whatsapp.php:157
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:348
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:353
 msgid "Joinotify account"
 msgstr "Cuenta de Joinotify"
 
@@ -5462,7 +5667,7 @@ msgstr ""
 msgid "Joinotify marketing consent"
 msgstr "Consentimiento de marketing de Joinotify"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:352
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:357
 msgid ""
 "Joinotify sends your WhatsApp messages through the official WhatsApp Cloud "
 "API. Connect your account to import your numbers and start sending."
@@ -5586,6 +5791,10 @@ msgstr "Última entrega: %s."
 msgid "Last error: %s."
 msgstr "Último error: %s."
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:206
+msgid "Last event received on %s."
+msgstr "Último evento recibido el %s."
+
 #: app/src/pages/contacts/tabs/ContactsTab.vue:287
 msgid "Last interaction"
 msgstr "Última interacción"
@@ -5619,7 +5828,7 @@ msgstr "Última ejecución detenida porque la sincronización fue desactivada."
 msgid "Last run was stopped."
 msgstr "Última ejecución fue detenida."
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:371
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:376
 msgid "Last synced"
 msgstr "Última sincronización"
 
@@ -5720,7 +5929,7 @@ msgstr "Longitud"
 msgid "Lesotho"
 msgstr "Lesoto"
 
-#: admin/src/Admin/Builder/Registry.php:1686
+#: admin/src/Admin/Builder/Registry.php:1687
 msgid "Less than"
 msgstr "Menor que"
 
@@ -5964,7 +6173,7 @@ msgstr "Malí"
 msgid "Malta"
 msgstr "Malta"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:443
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:448
 msgid "Manage numbers"
 msgstr "Gestionar números"
 
@@ -6073,7 +6282,7 @@ msgstr "Archivo de la biblioteca de medios"
 msgid "Media type"
 msgstr "Tipo de medio"
 
-#: admin/src/Api/Cloud_Client.php:1187
+#: admin/src/Api/Cloud_Client.php:1189
 msgid "Media upload did not return an id."
 msgstr "La carga de medios no devolvió un id."
 
@@ -6236,7 +6445,7 @@ msgstr "minutos"
 msgid "Minutes"
 msgstr "Minutos"
 
-#: admin/src/Api/Cloud_Client.php:1154
+#: admin/src/Api/Cloud_Client.php:1156
 msgid "Missing Cloud API token or phone number id for media upload."
 msgstr ""
 "Falta el token de la API de Cloud o el id del número de teléfono para la "
@@ -6331,7 +6540,7 @@ msgid "My automation"
 msgstr "Mi automatización"
 
 #: admin/src/Admin/Builder/Registry.php:167
-#: admin/src/Admin/Builder/Registry.php:1077
+#: admin/src/Admin/Builder/Registry.php:1078
 #. translators: %s: random number appended to the default automation name
 msgid "My automation #%s"
 msgstr "Mi automatización #%s"
@@ -6353,6 +6562,18 @@ msgstr "Myanmar"
 msgid "Name"
 msgstr "Nombre"
 
+#: admin/src/Integrations/Headpress.php:470
+msgid "Name of the first product in the cart."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:481
+msgid "Name of the first product still to review."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:475
+msgid "Name of the saved product."
+msgstr ""
+
 #: admin/src/Api/Transport.php:185
 msgid "Name the approved WhatsApp template to send."
 msgstr "Indica la plantilla aprobada de WhatsApp que se enviará."
@@ -6360,6 +6581,10 @@ msgstr "Indica la plantilla aprobada de WhatsApp que se enviará."
 #: app/src/pages/contacts/components/MergeModal.vue:105
 msgid "Name, e-mail or phone"
 msgstr "Nombre, correo electrónico o teléfono"
+
+#: admin/src/Integrations/Headpress.php:469
+msgid "Names of the products in the cart."
+msgstr ""
 
 #: admin/src/Validations/Country_Codes.php:118
 msgid "Namibia"
@@ -6377,7 +6602,7 @@ msgstr "Nepal"
 msgid "Netherlands"
 msgstr "Países Bajos"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:372
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:377
 msgid "Never"
 msgstr "Nunca"
 
@@ -6625,6 +6850,12 @@ msgstr "No hay artículo descargable en este pedido."
 msgid "No entries match the current filters."
 msgstr "No hay entradas que coincidan con los filtros actuales."
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:207
+msgid "No event received yet. They arrive as messages are delivered and read."
+msgstr ""
+"Todavía no se ha recibido ningún evento. Llegan a medida que los mensajes "
+"se entregan y se leen."
+
 #: admin/src/Rest/Builder_Variables_Meta_Keys.php:48
 msgid "No example post or meta keys were found for this entity."
 msgstr "No se encontraron publicaciones de ejemplo ni claves meta para esta entidad."
@@ -6759,7 +6990,7 @@ msgstr "número de teléfono no válido"
 msgid "No variables available."
 msgstr "No hay variables disponibles."
 
-#: admin/src/Api/Cloud_Client.php:1294
+#: admin/src/Api/Cloud_Client.php:1296
 msgid "No WhatsApp Business Account id is configured."
 msgstr "No hay id de Cuenta de Negocios de WhatsApp configurado."
 
@@ -6767,7 +6998,7 @@ msgstr "No hay id de Cuenta de Negocios de WhatsApp configurado."
 msgid "No WhatsApp Business Account is linked to this token yet."
 msgstr "Aún no hay ninguna cuenta de WhatsApp Business vinculada a este token."
 
-#: admin/src/Api/Cloud_Client.php:121
+#: admin/src/Api/Cloud_Client.php:123
 msgid "No WhatsApp Cloud API token is configured."
 msgstr "No hay token de la API de Cloud de WhatsApp configurado."
 
@@ -6838,7 +7069,7 @@ msgstr "Noruega"
 msgid "Not active on this site."
 msgstr "No activo en este sitio."
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:82
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:87
 msgid "Not connected"
 msgstr "No conectado"
 
@@ -6902,7 +7133,7 @@ msgstr ""
 "Número utilizado como destino predeterminado en los envíos de prueba. Por "
 "favor, incluye solo números con código de país + código de área."
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:365
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:370
 msgid "Numbers"
 msgstr "Números"
 
@@ -6938,6 +7169,7 @@ msgstr "De los enviados, %1$d %2$s."
 
 #: admin/src/Admin/Settings/Registry.php:640
 #: app/src/pages/contacts/tabs/SourcesTab.vue:218
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:45
 msgid "Off"
 msgstr "Apagar"
 
@@ -7035,7 +7267,7 @@ msgstr ""
 "Solo se muestra el prefijo público de tu clave. Elimínalo para conectar una "
 "cuenta diferente."
 
-#: admin/src/Admin/Builder/Registry.php:1717
+#: admin/src/Admin/Builder/Registry.php:1718
 msgid "Open"
 msgstr "Abierta"
 
@@ -7048,7 +7280,7 @@ msgid "Open integration settings"
 msgstr "Abrir configuración de integración"
 
 #: app/src/components/fields/CloudConnectField.vue:208
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:449
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:454
 msgid "Open panel"
 msgstr "Abrir panel"
 
@@ -7260,13 +7492,25 @@ msgstr "Pedido totalmente reembolsado"
 msgid "Order meta or checkout field (type the key)"
 msgstr "Meta de pedido o campo de pago (escribe la clave)"
 
+#: admin/src/Integrations/Headpress.php:448
+msgid "Order number."
+msgstr ""
+
 #: admin/src/Integrations/Woocommerce.php:2062
 msgid "Order paid"
 msgstr "Pedido pagado"
 
+#: admin/src/Integrations/Headpress.php:205
+msgid "Order partially paid"
+msgstr ""
+
 #: admin/src/Integrations/Woocommerce.php:441
 msgid "Order partially refunded"
 msgstr "Pedido parcialmente reembolsado"
+
+#: admin/src/Integrations/Headpress.php:201
+msgid "Order placed with split payment"
+msgstr ""
 
 #: app/src/builder/actions/settings/LoopSettings.vue:34
 msgid "Order purchased items"
@@ -7284,9 +7528,14 @@ msgstr "Estado del pedido"
 msgid "Order status changed"
 msgstr "Estado de un pedido cambiado"
 
+#: admin/src/Integrations/Headpress.php:657
 #: admin/src/Integrations/Woocommerce.php:2058
 msgid "Order total"
 msgstr "Total del pedido"
+
+#: admin/src/Integrations/Headpress.php:449
+msgid "Order total."
+msgstr ""
 
 #: app/src/registries/triggerContexts.ts:23
 msgid "Orders, status changes and purchase events."
@@ -7375,6 +7624,10 @@ msgstr "Paraguay"
 msgid "Parent flow:"
 msgstr "Flujo padre:"
 
+#: admin/src/Integrations/Headpress.php:456
+msgid "Parts of the order in one line: method, amount and status."
+msgstr ""
+
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:86
 #: templates/otp-login/myaccount/form-login.php:96
 #: templates/otp-login/shared/otp-login-form.php:55
@@ -7399,10 +7652,10 @@ msgstr ""
 msgid "Passwordless login settings"
 msgstr "Configuración de inicio de sesión sin contraseña"
 
-#: admin/src/Api/Connect.php:324
+#: admin/src/Api/Connect.php:333
 #: app/src/components/fields/JoinotifyApiKeyField.vue:75
 #: app/src/pages/onboarding/components/steps/ConnectStep.vue:57
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:239
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:244
 msgid "Paste the API key issued for this site on the Joinotify panel."
 msgstr "Pega la clave API emitida para este sitio en el panel de Joinotify."
 
@@ -7428,6 +7681,10 @@ msgstr ""
 msgid "Pause the workflow before the next step."
 msgstr "Pausa el flujo de trabajo antes del siguiente paso."
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:41
+msgid "Paused"
+msgstr "En pausa"
+
 #: app/src/pages/history/components/HistoryDetailsModal.vue:192
 msgid "Payload sent"
 msgstr "Carga enviada"
@@ -7436,9 +7693,17 @@ msgstr "Carga enviada"
 msgid "Payment confirmed"
 msgstr "Pago confirmado"
 
+#: admin/src/Integrations/Headpress.php:213
+msgid "Payment link sent by WhatsApp"
+msgstr ""
+
 #: admin/src/Integrations/Woocommerce.php:2070
 msgid "Payment method"
 msgstr "Forma de pago"
+
+#: admin/src/Integrations/Headpress.php:454
+msgid "Payment method of the last part paid."
+msgstr ""
 
 #: admin/src/Integrations/Wpforms.php:94
 msgid "Payment processed by PayPal"
@@ -7519,7 +7784,7 @@ msgid "Phone number"
 msgstr "Número de teléfono"
 
 #: admin/src/Integrations/Whatsapp.php:180
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:499
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:512
 msgid "Phone number ID"
 msgstr "ID de número de teléfono"
 
@@ -7613,6 +7878,14 @@ msgstr "Selecciona etiquetas…"
 #: app/src/pages/contacts/components/ImportModal.vue:285
 msgid "Pick the column that holds the phone number."
 msgstr "Selecciona la columna que contiene el número de teléfono."
+
+#: admin/src/Integrations/Headpress.php:454
+msgid "Pix"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:456
+msgid "Pix of $1,000.00 (paid), card of $700.00 and bank slip of $500.00"
+msgstr ""
 
 #: admin/src/Integrations/Otp_Login.php:162
 msgid "Pixel"
@@ -7973,6 +8246,10 @@ msgstr ""
 msgid "Registered senders"
 msgstr "Remitentes registrados"
 
+#: admin/src/Integrations/Headpress.php:478
+msgid "Regular price of the saved product (before the sale)."
+msgstr ""
+
 #: admin/src/Integrations/Otp_Login.php:164
 msgid "REM"
 msgstr "REM"
@@ -8035,7 +8312,7 @@ msgid "Removed from the suppression list."
 msgstr "Eliminado de la lista de supresión."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:199
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:542
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:555
 msgid ""
 "Removing the key stops all message delivery from this site. The numbers "
 "already imported are kept."
@@ -8255,6 +8532,10 @@ msgstr ""
 "Revisar integraciones, remitentes, retención de historial y las opciones "
 "avanzadas."
 
+#: admin/src/Integrations/Headpress.php:245
+msgid "Review requested (marketing)"
+msgstr ""
+
 #: admin/src/Validations/Country_Codes.php:36
 msgid "Romania"
 msgstr "Rumania"
@@ -8378,7 +8659,7 @@ msgstr "Guardar flujo"
 msgid "Save sources"
 msgstr "Guardar fuentes"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:536
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:549
 msgid "Save the settings to keep the new IDs."
 msgstr "Guarda los configuraciones para conservar los nuevos ID."
 
@@ -8393,6 +8674,18 @@ msgstr "Guardado"
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:236
 msgid "Saved — type a new one to replace it"
 msgstr "Guardado — escribe otro para reemplazarlo"
+
+#: admin/src/Integrations/Headpress.php:217
+msgid "Saved card about to expire"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:461
+msgid "Saved card brand and last digits."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:462
+msgid "Saved card expiry (MM/YYYY)."
+msgstr ""
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:156
 msgid "Saved Joinotify API key"
@@ -8873,6 +9166,10 @@ msgstr ""
 "Envía notificaciones a chats, grupos y canales de Telegram a través de un "
 "bot."
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:246
+msgid "Send test"
+msgstr "Enviar prueba"
+
 #: app/src/pages/settings/components/cards/PhoneActions.vue:374
 #: app/src/pages/settings/components/cards/PhoneActions.vue:380
 msgid "Send test message"
@@ -8921,6 +9218,13 @@ msgstr ""
 #: admin/src/Builder/Webhook_Action.php:81
 msgid "Send webhook"
 msgstr "Enviar webhook"
+
+#: admin/src/Integrations/Headpress.php:176
+msgid ""
+"Send WhatsApp messages for Headpress events: split payments, payment links, "
+"saved cards, account security, abandoned carts, wishlists and review "
+"requests."
+msgstr ""
 
 #: admin/src/Integrations/Elementor_Forms.php:87
 #: admin/src/Integrations/Whatsapp_Interactive.php:58
@@ -9065,7 +9369,7 @@ msgstr "Configurar Joinotify"
 
 #: admin/src/Admin/Menu.php:104
 #: admin/src/Admin/Menu.php:105
-#: admin/src/Core/Init.php:543
+#: admin/src/Core/Init.php:544
 #: app/src/components/builder/BuilderCanvasTrigger.vue:88
 #: app/src/components/flow/FlowNode.vue:296
 #: app/src/components/skeletons/PageShellSkeleton.vue:41
@@ -9142,6 +9446,14 @@ msgstr "Mostrar todo"
 msgid "Show archived fields (%d)"
 msgstr "Mostrar campos archivados (%d)"
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:199
+msgid ""
+"Show in the history whether each message was delivered, read or refused, "
+"and know when a contact replies."
+msgstr ""
+"Muestra en el historial si cada mensaje se entregó, se leyó o se rechazó, y "
+"entérate de cuándo responde un contacto."
+
 #: templates/otp-login/shared/otp-login-form.php:58
 msgid "Show password"
 msgstr "Mostrar contraseña"
@@ -9161,6 +9473,10 @@ msgstr "Sierra Leona"
 #: templates/otp-login/shared/otp-login-form.php:60
 msgid "Sign in"
 msgstr "Iniciar sesión"
+
+#: admin/src/Integrations/Headpress.php:229
+msgid "Sign-in method added"
+msgstr ""
 
 #: admin/src/Cloud_Sync/Cloud_Sync.php:360
 msgid "Sign-ups and profile updates of users who have a phone number."
@@ -9361,6 +9677,25 @@ msgstr ""
 "Almacenar errores, advertencias y solicitudes fallidas en una tabla "
 "dedicada visible desde la pantalla de registros de depuración."
 
+#: admin/src/Integrations/Headpress.php:476
+msgid "Storefront link of the saved product."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:472
+msgid "Storefront link that restores the cart."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:452
+msgid ""
+"Storefront link to pay the balance (the active payment link). For a "
+"template URL button, remove the base: {{ headpress_payment_url | "
+"remove:\"https://example.com/pay/\" }}."
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:482
+msgid "Storefront link to review the first product still to review."
+msgstr ""
+
 #: app/src/builder/actions/definitions/resendEmail.ts:66
 #: app/src/builder/actions/settings/ResendEmailSettings.vue:42
 #: app/src/builder/actions/settings/ResendEmailSettings.vue:45
@@ -9446,7 +9781,7 @@ msgstr "Sincronizar"
 msgid "Sync now"
 msgstr "Sincronizar ahora"
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:435
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:440
 msgid "Sync numbers"
 msgstr "Sincronizar números"
 
@@ -9750,6 +10085,26 @@ msgstr ""
 "El plugin %s del que depende este disparador no está instalado o activo. "
 "Este flujo no se procesará hasta que el plugin esté activo nuevamente."
 
+#: admin/src/Integrations/Headpress.php:752
+#. translators: %s: new account email, masked
+msgid "the account email is now %s"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:752
+#. translators: %s: new account email, masked
+msgid "the account email was changed"
+msgstr ""
+
+#: admin/src/Api/Webhooks.php:787
+msgid ""
+"The address of this site is not the one connected on the Joinotify panel, "
+"so the platform will not deliver here. Connect the site again from its "
+"current address."
+msgstr ""
+"La dirección de este sitio no es la que está conectada en el panel de "
+"Joinotify, así que la plataforma no entregará aquí. Vuelve a conectar el "
+"sitio desde su dirección actual."
+
 #: admin/src/AI/Workflow_Generator.php:63
 #: app/src/pages/builder/BuilderPage.vue:757
 #: app/src/stores/useWorkflowBuilderStore.ts:1233
@@ -9774,12 +10129,12 @@ msgstr "El aviso de IA está vacío."
 msgid "The AI returned an invalid workflow. Please try again."
 msgstr "La IA devolvió un flujo de trabajo no válido. Por favor, inténtalo de nuevo."
 
-#: admin/src/Api/Webhooks.php:175
+#: admin/src/Api/Webhooks.php:337
 msgid "The API did not return a signing secret for this endpoint."
 msgstr "La API no devolvió un secreto de firma para este endpoint."
 
-#: admin/src/Api/Connect.php:320
-#: admin/src/Rest/Cloud_Connect_Key.php:87
+#: admin/src/Api/Connect.php:329
+#: admin/src/Rest/Cloud_Connect_Key.php:90
 msgid ""
 "The API key of this site is defined in wp-config.php "
 "(JOINOTIFY_CLOUD_API_TOKEN) and can only be changed there."
@@ -9949,6 +10304,10 @@ msgstr ""
 "El nombre visible de este número aún espera la aprobación de Meta. WhatsApp "
 "no envía nada desde él hasta que se apruebe el nombre."
 
+#: admin/src/Api/Webhooks.php:601
+msgid "The endpoint of this site was removed on the Joinotify panel."
+msgstr "El endpoint de este sitio se eliminó en el panel de Joinotify."
+
 #: app/src/pages/onboarding/components/steps/PrivacyStep.vue:97
 msgid "The exact payload for this site right now"
 msgstr "La carga útil exacta para este sitio en este momento"
@@ -10020,15 +10379,16 @@ msgstr ""
 msgid "The Joinotify API could not be reached."
 msgstr "No se pudo conectar con la API de Joinotify."
 
-#: admin/src/Api/Connect.php:267
+#: admin/src/Api/Connect.php:269
 msgid "The Joinotify API did not return a key for this site."
 msgstr "La API de Joinotify no devolvió una clave para este sitio."
 
 #: admin/src/Api/Transport.php:196
+#: admin/src/Api/Webhooks.php:789
 msgid "The Joinotify API refused the key of this site."
 msgstr "La API de Joinotify rechazó la clave de este sitio."
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:97
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:102
 msgid ""
 "The Joinotify API refused the key of this site. It may have been revoked on "
 "the panel. Connect again to issue a new one."
@@ -10045,13 +10405,17 @@ msgstr ""
 "datos. Vuelve a conectar el sitio en Configuraciones → General; la "
 "sincronización se reanuda sola."
 
-#: admin/src/Api/Connect.php:454
+#: admin/src/Api/Connect.php:470
 msgid "The Joinotify panel did not return an API key."
 msgstr "El panel de Joinotify no devolvió una clave API."
 
-#: admin/src/Api/Connect.php:445
+#: admin/src/Api/Connect.php:461
 msgid "The Joinotify panel refused this connection. Start the connection again."
 msgstr "El panel de Joinotify rechazó esta conexión. Inicia la conexión de nuevo."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:223
+msgid "The Joinotify platform could not be reached."
+msgstr "No se pudo contactar con la plataforma de Joinotify."
 
 #: admin/src/Api/Cloud_Contacts.php:354
 msgid ""
@@ -10130,6 +10494,30 @@ msgid ""
 msgstr ""
 "El analizador acepta plugin_version, post y workflow_content y preserva "
 "campos adicionales durante la edición."
+
+#: admin/src/Integrations/Headpress.php:465
+#: admin/src/Integrations/Headpress.php:746
+msgid "the password was changed"
+msgstr ""
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:82
+msgid ""
+"The platform stopped delivering to this site after repeated failures. Check "
+"that the address below answers, then turn the reports back on."
+msgstr ""
+"La plataforma dejó de entregar a este sitio tras fallos repetidos. "
+"Comprueba que la dirección de abajo responde y vuelve a activar los "
+"informes."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:76
+msgid ""
+"The platform stopped delivering to this site on %1$s, after %2$d failed "
+"deliveries in a row. Check that the address below answers, then turn the "
+"reports back on."
+msgstr ""
+"La plataforma dejó de entregar a este sitio el %1$s, tras %2$d entregas "
+"fallidas seguidas. Comprueba que la dirección de abajo responde y vuelve a "
+"activar los informes."
 
 #: app/src/pages/onboarding/components/steps/AiStep.vue:47
 msgid ""
@@ -10210,7 +10598,7 @@ msgstr ""
 "Los registros seleccionados se eliminarán permanentemente. Esta acción no "
 "se puede deshacer."
 
-#: admin/src/Admin/Builder/Registry.php:1135
+#: admin/src/Admin/Builder/Registry.php:1136
 msgid "The selected template was not found."
 msgstr "La plantilla seleccionada no fue encontrada."
 
@@ -10265,6 +10653,26 @@ msgstr ""
 msgid "The templates could not be read."
 msgstr "No se pudieron leer las plantillas."
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:98
+msgid "The test event did not reach this site: it answered HTTP %1$d. %2$s"
+msgstr "El evento de prueba no llegó a este sitio: respondió HTTP %1$d. %2$s"
+
+#: admin/src/Rest/Cloud_Webhook_Settings.php:81
+msgid "The test event did not reach this site."
+msgstr "El evento de prueba no llegó a este sitio."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:101
+msgid "The test event did not reach this site. %s"
+msgstr "El evento de prueba no llegó a este sitio. %s"
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:91
+msgid "The test event reached this site in %d ms."
+msgstr "El evento de prueba llegó a este sitio en %d ms."
+
+#: admin/src/Rest/Cloud_Webhook_Settings.php:80
+msgid "The test event reached this site."
+msgstr "El evento de prueba llegó a este sitio."
+
 #: admin/src/Rest/Phone_Test_Message.php:196
 msgid "The test message was sent successfully!"
 msgstr "¡El mensaje de prueba se envió con éxito!"
@@ -10303,7 +10711,7 @@ msgstr ""
 msgid "The variable \"%s\" already exists. Choose another name."
 msgstr "La variable \"%s\" ya existe. Elige otro nombre."
 
-#: admin/src/Api/Webhooks.php:166
+#: admin/src/Api/Webhooks.php:791
 msgid "The webhook endpoint could not be registered."
 msgstr "No se pudo registrar el endpoint del webhook."
 
@@ -10377,11 +10785,11 @@ msgstr ""
 msgid "The workflow"
 msgstr "El flujo de trabajo"
 
-#: admin/src/Admin/Builder/Registry.php:1524
+#: admin/src/Admin/Builder/Registry.php:1525
 msgid "The workflow content is invalid."
 msgstr "El contenido del flujo de trabajo no es válido."
 
-#: admin/src/Admin/Builder/Registry.php:1544
+#: admin/src/Admin/Builder/Registry.php:1545
 msgid "The workflow has more than one trigger."
 msgstr "El flujo de trabajo tiene más de un desencadenador."
 
@@ -10389,7 +10797,7 @@ msgstr "El flujo de trabajo tiene más de un desencadenador."
 msgid "The workflow has no content to test."
 msgstr "El flujo de trabajo no tiene contenido para probar."
 
-#: admin/src/Admin/Builder/Registry.php:1538
+#: admin/src/Admin/Builder/Registry.php:1539
 msgid "The workflow has no trigger."
 msgstr "El flujo de trabajo no tiene desencadenador."
 
@@ -10397,7 +10805,7 @@ msgstr "El flujo de trabajo no tiene desencadenador."
 msgid "The workflow is not published."
 msgstr "El flujo de trabajo no está publicado."
 
-#: admin/src/Admin/Builder/Registry.php:1550
+#: admin/src/Admin/Builder/Registry.php:1551
 msgid "The workflow trigger is not configured."
 msgstr "El desencadenador del flujo de trabajo no está configurado."
 
@@ -10410,6 +10818,14 @@ msgstr "Hay configuraciones requeridas que no están configuradas"
 #: app/src/pages/contacts/components/ImportModal.vue:305
 msgid "These contacts agreed to receive marketing messages"
 msgstr "Estos contactos aceptaron recibir mensajes de marketing"
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:218
+msgid ""
+"They turn on by themselves once the site is served from a public HTTPS "
+"address."
+msgstr ""
+"Se activan solos cuando el sitio pase a servirse desde una dirección HTTPS "
+"pública."
 
 #: app/src/builder/actions/settings/ConditionSettings.vue:164
 msgid ""
@@ -10516,7 +10932,7 @@ msgid "This integration will be available soon."
 msgstr "Esta integración estará disponible pronto."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:196
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:395
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:400
 msgid ""
 "This key is defined in wp-config.php (JOINOTIFY_CLOUD_API_TOKEN) and can "
 "only be changed there."
@@ -10589,8 +11005,8 @@ msgstr ""
 "clientes reales. Si el sitio se mudó, vuelve a conectarlo en "
 "Configuraciones → General."
 
-#: admin/src/Rest/Cloud_Connect_Key.php:104
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:296
+#: admin/src/Rest/Cloud_Connect_Key.php:111
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:301
 msgid "This site is no longer connected to Joinotify."
 msgstr "Este sitio ya no está conectado a Joinotify."
 
@@ -11372,6 +11788,7 @@ msgstr "Rama verdadera"
 #: app/src/pages/contacts/tabs/SuppressionsTab.vue:162
 #: app/src/pages/history/HistoryPage.vue:336
 #: app/src/pages/queue/QueuePage.vue:241
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:271
 #: app/src/pages/workflows/WorkflowsPage.vue:85
 msgid "Try again"
 msgstr "Intenta de nuevo"
@@ -11387,6 +11804,18 @@ msgstr "Turquía"
 #: admin/src/Validations/Country_Codes.php:224
 msgid "Turkmenistan"
 msgstr "Turkmenistán"
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:255
+msgid "Turn back on"
+msgstr "Volver a activar"
+
+#: admin/src/Api/Webhooks.php:439
+msgid "Turn delivery reports on before testing them."
+msgstr "Activa los informes de entrega antes de probarlos."
+
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:263
+msgid "Turn on delivery reports"
+msgstr "Activar informes de entrega"
 
 #: app/src/pages/contacts/components/FormRuleEditor.vue:63
 msgid "Turn the submissions of this form into contacts"
@@ -11482,6 +11911,10 @@ msgstr "Uganda"
 msgid "Ukraine"
 msgstr "Ucrania"
 
+#: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:43
+msgid "Unavailable"
+msgstr "No disponible"
+
 #: app/src/components/base/BaseRichTextArea.vue:762
 #: app/src/components/base/BaseRichTextArea.vue:767
 msgid "Underline"
@@ -11507,7 +11940,7 @@ msgstr "Reino Unido"
 msgid "United States"
 msgstr "Estados Unidos"
 
-#: admin/src/Admin/Builder/Registry.php:1719
+#: admin/src/Admin/Builder/Registry.php:1720
 #: app/src/pages/contacts/labels.ts:26
 msgid "Unknown"
 msgstr "Desconocido"
@@ -11517,6 +11950,7 @@ msgid "Unknown (delivery reports are not set up)"
 msgstr "Desconocida (los informes de entrega no están configurados)"
 
 #: admin/src/Rest/Cloud_Sync_Action.php:82
+#: admin/src/Rest/Cloud_Webhook_Settings.php:85
 msgid "Unknown action."
 msgstr "Acción desconocida."
 
@@ -11687,6 +12121,7 @@ msgstr "Meta de usuario (escribe la clave)"
 
 #: admin/src/Integrations/Elementor.php:155
 #: admin/src/Integrations/Flexify_Checkout.php:375
+#: admin/src/Integrations/Headpress.php:666
 #: admin/src/Integrations/Woocommerce.php:2078
 #: admin/src/Integrations/Wordpress.php:310
 #: admin/src/Integrations/Wordpress.php:320
@@ -11849,6 +12284,10 @@ msgstr "Ver los eventos recientes registrados por el plugin."
 msgid "View workflows"
 msgstr "Ver flujos de trabajo"
 
+#: admin/src/Integrations/Headpress.php:461
+msgid "Visa ending in 4242"
+msgstr ""
+
 #: admin/src/Builder/Messages.php:127
 #. translators: 1: delay amount, 2: time unit (minutes, hours, days)
 msgid "Wait %1$s %2$s"
@@ -11982,6 +12421,10 @@ msgstr "Semanas"
 msgid "Western Sahara"
 msgstr "Sáhara Occidental"
 
+#: admin/src/Integrations/Headpress.php:465
+msgid "What changed in the account, as a short sentence."
+msgstr ""
+
 #: app/src/pages/settings/components/sections/GeneralSettingsSection.vue:66
 msgid "What is sent"
 msgstr "Qué se envía"
@@ -12016,7 +12459,7 @@ msgid "WhatsApp automation workflows created with Joinotify."
 msgstr "Flujos de trabajo de automatización de WhatsApp creados con Joinotify."
 
 #: admin/src/Integrations/Whatsapp.php:189
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:513
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:526
 msgid "WhatsApp Business Account ID"
 msgstr "ID de cuenta de WhatsApp Business"
 
@@ -12243,6 +12686,14 @@ msgstr "será movido a la papelera."
 msgid "will be removed permanently."
 msgstr "será eliminado permanentemente."
 
+#: admin/src/Integrations/Headpress.php:241
+msgid "Wishlist product back in stock (marketing)"
+msgstr ""
+
+#: admin/src/Integrations/Headpress.php:237
+msgid "Wishlist product on sale (marketing)"
+msgstr ""
+
 #: app/src/components/fields/CloudSyncStatusField.vue:60
 msgid "with an invalid phone number"
 msgstr "con un número de teléfono inválido"
@@ -12352,8 +12803,8 @@ msgid "Workflow not found or invalid post type."
 msgstr "Flujo de trabajo no encontrado o tipo de publicación no válido."
 
 #: admin/src/Admin/Builder/Registry.php:97
-#: admin/src/Admin/Builder/Registry.php:1185
-#: admin/src/Admin/Builder/Registry.php:1255
+#: admin/src/Admin/Builder/Registry.php:1186
+#: admin/src/Admin/Builder/Registry.php:1256
 #: admin/src/Rest/Builder_Test.php:58
 msgid "Workflow not found."
 msgstr "Flujo de trabajo no encontrado."
@@ -12362,7 +12813,7 @@ msgstr "Flujo de trabajo no encontrado."
 msgid "Workflow not saved yet."
 msgstr "Flujo de trabajo aún no guardado."
 
-#: admin/src/Admin/Builder/Registry.php:1232
+#: admin/src/Admin/Builder/Registry.php:1233
 msgid "Workflow saved as draft: fix the reported issues before publishing."
 msgstr ""
 "Flujo de trabajo guardado como borrador: corrige los problemas reportados "
@@ -12373,7 +12824,7 @@ msgid "Workflow saved successfully."
 msgstr "Flujo de trabajo guardado con éxito."
 
 #: admin/src/Admin/Builder/Registry.php:91
-#: admin/src/Admin/Builder/Registry.php:1233
+#: admin/src/Admin/Builder/Registry.php:1234
 msgid "Workflow saved."
 msgstr "Flujo de trabajo guardado."
 
@@ -12559,7 +13010,7 @@ msgstr ""
 "sitio para listarlos, añade contactos manualmente y sincroniza los que tus "
 "integraciones recojan."
 
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:94
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:99
 msgid ""
 "Your Joinotify account is blocked for sending. Check your plan on the "
 "Joinotify panel."
@@ -12568,12 +13019,12 @@ msgstr ""
 "panel de Joinotify."
 
 #: admin/src/Rest/Cloud_Connect_Finish.php:56
-#: admin/src/Rest/Cloud_Connect_Key.php:61
-#: admin/src/Rest/Cloud_Connect_License.php:52
+#: admin/src/Rest/Cloud_Connect_Key.php:62
+#: admin/src/Rest/Cloud_Connect_License.php:53
 #: admin/src/Rest/Onboarding_Connect.php:57
 #: app/src/components/fields/CloudConnectField.vue:133
 #: app/src/pages/onboarding/OnboardingPage.vue:202
-#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:216
+#: app/src/pages/settings/components/cards/JoinotifyConnectionCard.vue:221
 msgid "Your Joinotify account is connected."
 msgstr "Tu cuenta de Joinotify está conectada."
 
@@ -12590,7 +13041,7 @@ msgstr ""
 "Tu cuenta de Joinotify necesita atención antes de que pueda ser utilizada. "
 "Abre el panel para resolver la facturación."
 
-#: admin/src/Api/Connect.php:258
+#: admin/src/Api/Connect.php:260
 msgid "Your license is not linked to a Joinotify Cloud account yet."
 msgstr "Tu licencia aún no está vinculada a una cuenta de Joinotify Cloud."
 

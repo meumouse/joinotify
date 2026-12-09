@@ -29,7 +29,10 @@ class Webhook_Handler {
     /**
      * Route one delivery to the right consumer.
      *
+     * The platform's test event is only recorded (see Webhooks::record_test()).
+     *
      * @since 2.3.0
+     * @version 2.8.1
      * @param array $event | Decoded delivery body.
      * @return void
      */
@@ -40,6 +43,15 @@ class Webhook_Handler {
 
         $field = (string) ( $event['field'] ?? '' );
         $value = isset( $event['value'] ) && is_array( $event['value'] ) ? $event['value'] : array();
+
+        // The platform's test event is a made-up inbound message: handled as one,
+        // it would open a 24-hour window for a number that does not exist and reach
+        // every listener of the hook below. It only proves the delivery works.
+        if ( Webhooks::is_test_event( $value ) ) {
+            Webhooks::record_test();
+
+            return;
+        }
 
         switch ( $field ) {
             case 'messages':

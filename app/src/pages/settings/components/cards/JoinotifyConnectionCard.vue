@@ -18,11 +18,16 @@
  * The key never reaches the browser: the card only knows whether one is
  * stored and its public prefix.
  *
+ * Once connected, the card also holds the delivery reports block
+ * (DeliveryReportsPanel), which reads its own status from the platform.
+ *
  * @since 2.8.0
+ * @version 2.8.1
  */
 import { computed, inject, onMounted, ref } from 'vue';
 import { __, _n, sprintf, textDomain } from '../../../../utils/i18n';
 import BaseButton from '../../../../components/base/BaseButton.vue';
+import DeliveryReportsPanel from './DeliveryReportsPanel.vue';
 
 const props = defineProps({
   connection: { type: Object, default: () => ({}) },
@@ -489,6 +494,14 @@ onMounted(() => {
     </div>
 
     <p v-if="errorMessage" class="mt-4 text-[13px] leading-5 text-rose-600" role="alert">{{ errorMessage }}</p>
+
+    <!-- Delivery reports: the webhook endpoint the platform delivers statuses and replies to -->
+    <DeliveryReportsPanel
+      v-if="state !== 'disconnected'"
+      :key="connection.key_prefix || 'connected'"
+      class="mt-6 border-t border-slate-200 pt-5"
+      @notify="(message, type) => emit('notify', message, type)"
+    />
 
     <!-- Advanced: the default origin and business account, filled in on connect -->
     <details v-if="state !== 'disconnected'" class="mt-6 border-t border-slate-200 pt-4">

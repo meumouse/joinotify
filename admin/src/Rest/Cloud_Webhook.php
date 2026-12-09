@@ -51,6 +51,7 @@ class Cloud_Webhook extends Abstract_Route {
      * Handle the request.
      *
      * @since 2.3.0
+     * @version 2.8.1
      * @param WP_REST_Request $request REST request instance.
      * @return \WP_REST_Response
      */
@@ -74,6 +75,9 @@ class Cloud_Webhook extends Abstract_Route {
         if ( ! is_array( $payload ) ) {
             return new \WP_REST_Response( array( 'status' => 'error' ), 400 );
         }
+
+        // Shown on the connection card as the last delivery this site received.
+        Webhooks::record_received();
 
         foreach ( self::extract_events( $payload ) as $event ) {
             Webhook_Handler::handle( $event );

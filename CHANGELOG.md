@@ -8,6 +8,22 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 
 ## [Unreleased]
 
+### Added
+
+- A "Delivery reports" block in the Joinotify connection card (Settings → General), with the state of the site's webhook, the last event received and actions to turn the reports on, send a test event and turn them back on after the platform paused them
+
+### Changed
+
+- The site's webhook endpoint is checked against the platform at most every twelve hours, and its address and events are corrected when they drift, such as after a site moves to another address
+- Connecting again reuses the site's webhook endpoint instead of creating another one
+
+### Fixed
+
+- Connecting with the license now also sets up the delivery reports
+- Disconnecting, or connecting with another key, removes the site's webhook endpoint, so the platform no longer delivers to a site that would refuse it
+- The platform's test event is no longer handled as a real inbound message, which opened a 24-hour window for a made-up number
+- A key restricted to some numbers can set up the delivery reports, filtered to the site's business account
+
 ## [2.8.0] - 2026-11-30
 
 ### Added

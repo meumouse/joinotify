@@ -52,11 +52,17 @@
       "Account not connected": [
         "Account not connected"
       ],
+      "Active": [
+        "Active"
+      ],
       "Add variable": [
         "Add variable"
       ],
       "Address": [
         "Address"
+      ],
+      "Address:": [
+        "Address:"
       ],
       "Advanced": [
         "Advanced"
@@ -256,6 +262,9 @@
       "Could not update the connection.": [
         "Could not update the connection."
       ],
+      "Could not update the delivery reports.": [
+        "Could not update the delivery reports."
+      ],
       "Counting your customers…": [
         "Counting your customers…"
       ],
@@ -285,6 +294,15 @@
       ],
       "Default origin for messages. Filled in when you connect; change it only to send from a different number by default.": [
         "Default origin for messages. Filled in when you connect; change it only to send from a different number by default."
+      ],
+      "Delivery reports": [
+        "Delivery reports"
+      ],
+      "Delivery reports are not set up for this site yet.": [
+        "Delivery reports are not set up for this site yet."
+      ],
+      "Delivery reports are on.": [
+        "Delivery reports are on."
       ],
       "Deprecated": [
         "Deprecated"
@@ -517,6 +535,9 @@
       "Last error: %s.": [
         "Last error: %s."
       ],
+      "Last event received on %s.": [
+        "Last event received on %s."
+      ],
       "Last run finished on %s.": [
         "Last run finished on %s."
       ],
@@ -631,6 +652,9 @@
       "No entries match the current filters.": [
         "No entries match the current filters."
       ],
+      "No event received yet. They arrive as messages are delivered and read.": [
+        "No event received yet. They arrive as messages are delivered and read."
+      ],
       "No logs available.": [
         "No logs available."
       ],
@@ -673,6 +697,9 @@
       "Of those sent, %1$d %2$s.": [
         "Of those sent, %1$d %2$s."
       ],
+      "Off": [
+        "Off"
+      ],
       "Offer expiration": [
         "Offer expiration"
       ],
@@ -708,6 +735,9 @@
       ],
       "Paste the API key issued for this site on the Joinotify panel.": [
         "Paste the API key issued for this site on the Joinotify panel."
+      ],
+      "Paused": [
+        "Paused"
       ],
       "Phone number ID": [
         "Phone number ID"
@@ -856,6 +886,9 @@
       "Send free text, or an approved template that also reaches contacts outside the 24-hour window.": [
         "Send free text, or an approved template that also reaches contacts outside the 24-hour window."
       ],
+      "Send test": [
+        "Send test"
+      ],
       "Send test message": [
         "Send test message"
       ],
@@ -894,6 +927,9 @@
       ],
       "Show all": [
         "Show all"
+      ],
+      "Show in the history whether each message was delivered, read or refused, and know when a contact replies.": [
+        "Show in the history whether each message was delivered, read or refused, and know when a contact replies."
       ],
       "Shown in the variable picker": [
         "Shown in the variable picker"
@@ -967,8 +1003,29 @@
       "The Joinotify key of this site was revoked or cannot send this data. Connect the site again in Settings → General; the sync resumes on its own.": [
         "The Joinotify key of this site was revoked or cannot send this data. Connect the site again in Settings → General; the sync resumes on its own."
       ],
+      "The Joinotify platform could not be reached.": [
+        "The Joinotify platform could not be reached."
+      ],
+      "The platform stopped delivering to this site after repeated failures. Check that the address below answers, then turn the reports back on.": [
+        "The platform stopped delivering to this site after repeated failures. Check that the address below answers, then turn the reports back on."
+      ],
+      "The platform stopped delivering to this site on %1$s, after %2$d failed deliveries in a row. Check that the address below answers, then turn the reports back on.": [
+        "The platform stopped delivering to this site on %1$s, after %2$d failed deliveries in a row. Check that the address below answers, then turn the reports back on."
+      ],
+      "The test event did not reach this site: it answered HTTP %1$d. %2$s": [
+        "The test event did not reach this site: it answered HTTP %1$d. %2$s"
+      ],
+      "The test event did not reach this site. %s": [
+        "The test event did not reach this site. %s"
+      ],
+      "The test event reached this site in %d ms.": [
+        "The test event reached this site in %d ms."
+      ],
       "The WhatsApp account of this sender does not have this template, so WhatsApp would refuse it. Choose a template from this list or another sender.": [
         "The WhatsApp account of this sender does not have this template, so WhatsApp would refuse it. Choose a template from this list or another sender."
+      ],
+      "They turn on by themselves once the site is served from a public HTTPS address.": [
+        "They turn on by themselves once the site is served from a public HTTPS address."
       ],
       "This contact has not messaged this number in the last 24 hours, so WhatsApp will refuse free text. Send an approved template instead.": [
         "This contact has not messaged this number in the last 24 hours, so WhatsApp will refuse free text. Send an approved template instead."
@@ -1009,11 +1066,20 @@
       "Try again": [
         "Try again"
       ],
+      "Turn back on": [
+        "Turn back on"
+      ],
+      "Turn on delivery reports": [
+        "Turn on delivery reports"
+      ],
       "Turn this on to enable debug mode and inspect errors and other relevant information.": [
         "Turn this on to enable debug mode and inspect errors and other relevant information."
       ],
       "Type your test message...": [
         "Type your test message..."
+      ],
+      "Unavailable": [
+        "Unavailable"
       ],
       "Underline": [
         "Underline"
