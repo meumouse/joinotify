@@ -16,6 +16,7 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 
 - The site's webhook endpoint is checked against the platform at most every twelve hours, and its address and events are corrected when they drift, such as after a site moves to another address
 - Connecting again reuses the site's webhook endpoint instead of creating another one
+- The plugin icon on WordPress.org is the Joinotify mark in white on a green rounded square, with PNG versions for where the SVG is not used
 
 ### Fixed
 
