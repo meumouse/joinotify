@@ -8,6 +8,8 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 
 ## [Unreleased]
 
+## [2.8.1] - 2026-12-09
+
 ### Added
 
 - A "Delivery reports" block in the Joinotify connection card (Settings → General), with the state of the site's webhook, the last event received and actions to turn the reports on, send a test event and turn them back on after the platform paused them
@@ -724,7 +726,8 @@ Release tooling only; the shipped package is unchanged since 2.3.2.
 
 - Initial release
 
-[Unreleased]: https://github.com/meumouse/joinotify/compare/v2.8.0...HEAD
+[Unreleased]: https://github.com/meumouse/joinotify/compare/v2.8.1...HEAD
+[2.8.1]: https://github.com/meumouse/joinotify/compare/v2.8.0...v2.8.1
 [2.8.0]: https://github.com/meumouse/joinotify/compare/v2.7.2...v2.8.0
 [2.7.2]: https://github.com/meumouse/joinotify/compare/v2.7.1...v2.7.2
 [2.7.1]: https://github.com/meumouse/joinotify/compare/v2.7.0...v2.7.1

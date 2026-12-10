@@ -4,7 +4,7 @@ Tags: automation, whatsapp, marketing, notifications, notify
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 8.1.0
-Stable tag: 2.8.0
+Stable tag: 2.8.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -181,6 +181,15 @@ You can reopen the wizard at any time from `wp-admin/admin.php?page=joinotify-on
 
 == Changelog ==
 
+= 2.8.1 =
+* New: a "Delivery reports" block in the Joinotify connection card (Settings → General) shows whether delivery and read reports reach the site, when the last one arrived, and lets you turn them on, send a test event and turn them back on after the platform paused them.
+* Changed: the site's webhook endpoint is checked every twelve hours at most and corrected when the site address or its events change; connecting again reuses it instead of creating another one.
+* Changed: new plugin icon.
+* Fixed: connecting with the license now also sets up the delivery reports.
+* Fixed: disconnecting, or connecting with another key, removes the site's webhook endpoint, so the platform stops delivering to a site that would refuse it.
+* Fixed: the platform's test event is no longer handled as an inbound message.
+* Fixed: the Headpress integration is translated into every bundled language.
+
 = 2.8.0 =
 * New: a Joinotify connection card at the top of Settings → General, with the account, the numbers and the last sync.
 * New: WhatsApp steps in the builder warn when the site is not connected to Joinotify.
@@ -356,6 +365,9 @@ You can reopen the wizard at any time from `wp-admin/admin.php?page=joinotify-on
 * New: attachments on e-mail (Resend) and WhatsApp media actions.
 
 == Upgrade Notice ==
+
+= 2.8.1 =
+Shows whether delivery and read reports reach your site, with a test button, in Settings → General. Disconnecting now also stops the platform from delivering to the site. The Headpress integration is now translated.
 
 = 2.8.0 =
 WhatsApp is always on now, so sites that had turned it off get their WhatsApp steps back. Telegram and Resend are deprecated and leave in 3.0.0: replace those steps with WhatsApp messages. Order workflows no longer run for hidden orders.
