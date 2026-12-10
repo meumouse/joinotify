@@ -19,6 +19,8 @@ namespace {
 
 define( 'ABSPATH', __DIR__ . '/' );
 define( 'DAY_IN_SECONDS', 86400 );
+define( 'HOUR_IN_SECONDS', 3600 );
+define( 'MINUTE_IN_SECONDS', 60 );
 
 $failures = 0;
 $assertions = 0;
@@ -84,6 +86,13 @@ function is_wp_error( $thing ) { return $thing instanceof WP_Error; }
 
 namespace MeuMouse\Joinotify\Core {
 	class Logger { public static function register_log( $m, $l = 'INFO' ) {} }
+
+	// Webhooks reads the connection and the business account through these.
+	class Helpers {
+		public static function cloud_api_ready() { return true; }
+		public static function cloud_api_token() { return 'sk_test_site'; }
+		public static function cloud_waba_id() { return ''; }
+	}
 
 	class Debug_Log {
 		public static $records = array();
@@ -282,6 +291,23 @@ reset_state();
 Webhook_Handler::handle( array( 'field' => 'unknown_event', 'value' => array() ) );
 check( 'an unknown event is ignored without side effects', 0 === Template_Repository::$flushes && 0 === count( Message_History::$updates ) );
 check( 'every verified delivery fires the extension hook', in_array( 'Joinotify/Cloud_Api/Webhook_Event', $GLOBALS['actions'], true ) );
+
+echo "\nWebhook_Handler test event of the platform\n";
+reset_state();
+
+// The platform's test event is a made-up inbound message from 5500000000000.
+Webhook_Handler::handle( array(
+	'field' => 'messages',
+	'value' => array(
+		'messaging_product' => 'whatsapp',
+		'messages' => array( array( 'from' => '5500000000000', 'id' => 'wamid.TEST', 'type' => 'text' ) ),
+		'joinotify_test' => true,
+	),
+) );
+
+check( 'the test event opens no window', ! Webhook_Handler::window_is_open( '5500000000000' ) );
+check( 'the test event fires no extension hook', ! in_array( 'Joinotify/Cloud_Api/Webhook_Event', (array) $GLOBALS['actions'], true ) );
+check( 'the test event is recorded', (int) get_option( Webhooks::LAST_TEST_OPTION ) > 0 );
 
 echo "\n";
 echo $failures > 0

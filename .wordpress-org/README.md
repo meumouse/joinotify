@@ -1,53 +1,64 @@
-# Arte da página do WordPress.org
+# WordPress.org page artwork
 
-Esta pasta **não é enviada dentro do plugin**. O `scripts/deploy-svn.mjs` espelha o conteúdo dela
-para o diretório `assets/` do SVN — que fica **ao lado** de `trunk/`, fora do pacote que o usuário
-instala. É de onde o WordPress.org tira o banner, o ícone e as capturas de tela da página pública.
+This folder is **not shipped inside the plugin**. `scripts/deploy-svn.mjs` mirrors its contents to
+the SVN `assets/` directory — which sits **next to** `trunk/`, outside the package users install.
+It is where WordPress.org takes the banner, the icon and the screenshots of the public page from.
 
-> Cuidado com a ambiguidade: a pasta `assets/` **dentro** do plugin (`assets/brand/`) contém os
-> arquivos de runtime (SVGs da marca) e continua indo dentro do ZIP normalmente. São coisas
-> diferentes com o mesmo nome.
+> Mind the shared name: the `assets/` folder **inside** the plugin (`assets/brand/`) holds runtime
+> files (the brand SVGs) and still goes into the ZIP as usual. They are different things with the
+> same name.
 
-## Arquivos esperados
+## Expected files
 
-Todos são opcionais — a página funciona sem eles, só fica sem graça.
+All of them are optional — the page works without them, it just looks bare.
 
-| Arquivo | Dimensões | Observações |
+| File | Size | Notes |
 | --- | --- | --- |
-| `banner-772x250.png` | 772 × 250 | Banner padrão, no topo da página. |
-| `banner-1544x500.png` | 1544 × 500 | Versão retina do banner. |
-| `icon-128x128.png` | 128 × 128 | Ícone na busca e na tela de plugins do admin. |
-| `icon-256x256.png` | 256 × 256 | Versão retina do ícone. |
-| `screenshot-1.png` | livre | Corresponde ao item 1 de `== Screenshots ==` no `readme.txt`. |
-| `screenshot-2.png` | livre | Item 2, e assim por diante. |
+| `banner-772x250.png` | 772 × 250 | Standard banner, at the top of the page. |
+| `banner-1544x500.png` | 1544 × 500 | Retina banner. |
+| `icon.svg` | vector | Icon in the search results and on the admin's plugin screens. |
+| `icon-128x128.png` | 128 × 128 | PNG icon, for where the SVG is not used. |
+| `icon-256x256.png` | 256 × 256 | Retina PNG icon. |
+| `screenshot-1.png` | any | Matches item 1 of `== Screenshots ==` in `readme.txt`. |
+| `screenshot-2.png` | any | Item 2, and so on. |
 
-Também são aceitos `.jpg` e `.gif`. Para o ícone, um `icon.svg` substitui os dois PNGs.
+`.jpg` and `.gif` are accepted too (the banners here are `.jpg`).
 
-## Capturas de tela
+## Icon
 
-A numeração é posicional: `screenshot-N.png` é descrito pela N-ésima linha da seção
-`== Screenshots ==` do `readme.txt`. Hoje o `readme.txt` declara quatro:
+The icon is the Joinotify mark in white on the green rounded square (`#22c55e`). Its source is
+`Branding/plugin-cover.svg` (and the `.ai` next to it) in the Joinotify design files. `icon.svg` is
+that drawing without the editor's markup, and the two PNGs are rendered from it at their exact
+sizes, so all three match. When the artwork changes, replace the three together.
+
+The mark alone, without the square, is what the plugin itself shows: `assets/brand/` inside the
+plugin and the white admin menu icon in `Admin\Menu`.
+
+## Screenshots
+
+Numbering is positional: `screenshot-N.png` is described by the N-th line of the
+`== Screenshots ==` section of `readme.txt`. Today `readme.txt` declares four:
 
 1. The visual workflow builder.
 2. The workflow actions library.
 3. Message history with delivery status.
 4. Settings, with integrations and senders.
 
-Se você adicionar, remover ou reordenar imagens aqui, ajuste a lista do `readme.txt` junto — as
-legendas erradas ficam visíveis na página pública.
+If you add, remove or reorder images here, update the `readme.txt` list with them — wrong captions
+show on the public page.
 
-Use largura de 1280 px ou mais; o diretório reduz para exibir, então imagens pequenas ficam borradas.
+Use a width of 1280 px or more; the directory scales images down, so small ones look blurry.
 
-## Publicando
+## Publishing
 
 ```bash
 npm run deploy:assets
 ```
 
-Isso faz um ensaio (nada é publicado). Confirme o diff e publique com:
+That is a dry run (nothing is published). Check the diff and publish with:
 
 ```bash
 node scripts/deploy-svn.mjs --assets-only --commit
 ```
 
-A página pública leva cerca de 15 minutos para refletir a mudança.
+The public page takes about 15 minutes to reflect the change.

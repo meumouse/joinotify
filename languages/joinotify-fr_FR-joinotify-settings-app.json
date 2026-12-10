@@ -52,11 +52,17 @@
       "Account not connected": [
         "Compte non connecté"
       ],
+      "Active": [
+        "Actif"
+      ],
       "Add variable": [
         "Ajouter une variable"
       ],
       "Address": [
         "Adresse"
+      ],
+      "Address:": [
+        "Adresse :"
       ],
       "Advanced": [
         "Avancé"
@@ -256,6 +262,9 @@
       "Could not update the connection.": [
         "Impossible de mettre à jour la connexion."
       ],
+      "Could not update the delivery reports.": [
+        "Impossible de mettre à jour les rapports de livraison."
+      ],
       "Counting your customers…": [
         "Comptage de vos clients…"
       ],
@@ -285,6 +294,15 @@
       ],
       "Default origin for messages. Filled in when you connect; change it only to send from a different number by default.": [
         "Origine par défaut pour les messages. Rempli lors de la connexion ; changez-le uniquement pour envoyer par défaut depuis un numéro différent."
+      ],
+      "Delivery reports": [
+        "Rapports de livraison"
+      ],
+      "Delivery reports are not set up for this site yet.": [
+        "Les rapports de livraison ne sont pas encore configurés sur ce site."
+      ],
+      "Delivery reports are on.": [
+        "Les rapports de livraison sont activés."
       ],
       "Deprecated": [
         "Obsolète"
@@ -517,6 +535,9 @@
       "Last error: %s.": [
         "Dernière erreur : %s."
       ],
+      "Last event received on %s.": [
+        "Dernier événement reçu le %s."
+      ],
       "Last run finished on %s.": [
         "Dernière exécution terminée le %s."
       ],
@@ -631,6 +652,9 @@
       "No entries match the current filters.": [
         "Aucune entrée ne correspond aux filtres actuels."
       ],
+      "No event received yet. They arrive as messages are delivered and read.": [
+        "Aucun événement reçu pour l'instant. Ils arrivent au fur et à mesure que les messages sont livrés et lus."
+      ],
       "No logs available.": [
         "Aucun journal disponible."
       ],
@@ -673,6 +697,9 @@
       "Of those sent, %1$d %2$s.": [
         "Parmi ceux envoyés, %1$d %2$s."
       ],
+      "Off": [
+        "Désactivé"
+      ],
       "Offer expiration": [
         "Expiration de l’offre"
       ],
@@ -708,6 +735,9 @@
       ],
       "Paste the API key issued for this site on the Joinotify panel.": [
         "Collez la clé API émise pour ce site sur le panneau Joinotify."
+      ],
+      "Paused": [
+        "En pause"
       ],
       "Phone number ID": [
         "ID de numéro de téléphone"
@@ -856,6 +886,9 @@
       "Send free text, or an approved template that also reaches contacts outside the 24-hour window.": [
         "Envoyez un texte libre, ou un modèle approuvé qui atteint aussi les contacts en dehors de la fenêtre de 24 heures."
       ],
+      "Send test": [
+        "Envoyer un test"
+      ],
       "Send test message": [
         "Envoyer un message test"
       ],
@@ -894,6 +927,9 @@
       ],
       "Show all": [
         "Afficher tout"
+      ],
+      "Show in the history whether each message was delivered, read or refused, and know when a contact replies.": [
+        "Affichez dans l'historique si chaque message a été livré, lu ou refusé, et sachez quand un contact répond."
       ],
       "Shown in the variable picker": [
         "Affiché dans le sélecteur de variables"
@@ -967,8 +1003,29 @@
       "The Joinotify key of this site was revoked or cannot send this data. Connect the site again in Settings → General; the sync resumes on its own.": [
         "La clé Joinotify de ce site a été révoquée ou ne peut pas envoyer ces données. Reconnectez le site dans Paramètres → Général ; la synchronisation reprend d’elle-même."
       ],
+      "The Joinotify platform could not be reached.": [
+        "La plateforme Joinotify n'a pas pu être contactée."
+      ],
+      "The platform stopped delivering to this site after repeated failures. Check that the address below answers, then turn the reports back on.": [
+        "La plateforme a cessé de livrer à ce site après des échecs répétés. Vérifiez que l'adresse ci-dessous répond, puis réactivez les rapports."
+      ],
+      "The platform stopped delivering to this site on %1$s, after %2$d failed deliveries in a row. Check that the address below answers, then turn the reports back on.": [
+        "La plateforme a cessé de livrer à ce site le %1$s, après %2$d livraisons échouées d'affilée. Vérifiez que l'adresse ci-dessous répond, puis réactivez les rapports."
+      ],
+      "The test event did not reach this site: it answered HTTP %1$d. %2$s": [
+        "L'événement de test n'a pas atteint ce site : il a répondu HTTP %1$d. %2$s"
+      ],
+      "The test event did not reach this site. %s": [
+        "L'événement de test n'a pas atteint ce site. %s"
+      ],
+      "The test event reached this site in %d ms.": [
+        "L'événement de test a atteint ce site en %d ms."
+      ],
       "The WhatsApp account of this sender does not have this template, so WhatsApp would refuse it. Choose a template from this list or another sender.": [
         "Le compte WhatsApp de cet expéditeur n'a pas ce modèle, WhatsApp le refuserait donc. Choisissez un modèle de cette liste ou un autre expéditeur."
+      ],
+      "They turn on by themselves once the site is served from a public HTTPS address.": [
+        "Ils s'activent d'eux-mêmes dès que le site est servi depuis une adresse HTTPS publique."
       ],
       "This contact has not messaged this number in the last 24 hours, so WhatsApp will refuse free text. Send an approved template instead.": [
         "Ce contact n'a pas écrit à ce numéro au cours des dernières 24 heures, WhatsApp refusera donc le texte libre. Envoyez plutôt un modèle approuvé."
@@ -1009,11 +1066,20 @@
       "Try again": [
         "Réessayer"
       ],
+      "Turn back on": [
+        "Réactiver"
+      ],
+      "Turn on delivery reports": [
+        "Activer les rapports de livraison"
+      ],
       "Turn this on to enable debug mode and inspect errors and other relevant information.": [
         "Activez ceci pour activer le mode débogage et inspecter les erreurs et d'autres informations pertinentes."
       ],
       "Type your test message...": [
         "Tapez votre message de test..."
+      ],
+      "Unavailable": [
+        "Indisponible"
       ],
       "Underline": [
         "Souligner"

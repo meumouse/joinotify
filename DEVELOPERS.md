@@ -914,7 +914,9 @@ The contact block needs a `ref`: without one the event is still recorded, but re
 
 The action `Joinotify/Cloud_Sync/Ready` fires once the sync is on and its emitters are listening —
 the place to hook your own emitters. Platform webhook deliveries (including `contact.opted_in` /
-`contact.opted_out`) reach `Joinotify/Cloud_Api/Webhook_Event` as `( $field, $value )`.
+`contact.opted_out`) reach `Joinotify/Cloud_Api/Webhook_Event` as `( $field, $value )`. The
+platform's test event (sent from the "Delivery reports" block of Settings → General, marked
+`joinotify_test` in its `value`) never reaches that hook: it is only recorded as the last test received.
 
 The event catalog, with a sample of every event's data, is published in the Joinotify
 documentation ("Catálogo de eventos do site"); the samples come from `Cloud_Sync\Catalog::definitions()`.
