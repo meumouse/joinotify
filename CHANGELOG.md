@@ -23,6 +23,7 @@ Releases before 2.0.0 did not strictly follow SemVer, so their numbering is not 
 - Disconnecting, or connecting with another key, removes the site's webhook endpoint, so the platform no longer delivers to a site that would refuse it
 - The platform's test event is no longer handled as a real inbound message, which opened a 24-hour window for a made-up number
 - A key restricted to some numbers can set up the delivery reports, filtered to the site's business account
+- The texts of the Headpress integration (triggers, variables and samples) are translated into every bundled language, instead of showing in English
 
 ## [2.8.0] - 2026-11-30
 

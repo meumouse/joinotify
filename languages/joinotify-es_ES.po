@@ -183,7 +183,7 @@ msgstr "%1$s %2$s: %3$s"
 #: admin/src/Integrations/Headpress.php:828
 #. translators: 1: comma-separated items, 2: last item
 msgid "%1$s and %2$s"
-msgstr ""
+msgstr "%1$s y %2$s"
 
 #: admin/src/Admin/Queue/Registry.php:283
 #: admin/src/Integrations/Headpress.php:1280
@@ -194,7 +194,7 @@ msgstr "%1$s en %2$s"
 #: admin/src/Integrations/Headpress.php:598
 #. translators: 1: card brand, 2: last four digits
 msgid "%1$s ending in %2$s"
-msgstr ""
+msgstr "%1$s terminada en %2$s"
 
 #: admin/src/Integrations/Deprecated_Integrations.php:153
 #: app/src/builder/actions/utils/deprecation.ts:25
@@ -209,7 +209,7 @@ msgstr ""
 #: admin/src/Integrations/Headpress.php:797
 #. translators: 1: payment method, 2: amount
 msgid "%1$s of %2$s"
-msgstr ""
+msgstr "%1$s de %2$s"
 
 #: admin/src/Rest/Builder_Test.php:180
 #. translators: 1: why the send failed, 2: the error returned by WhatsApp
@@ -370,7 +370,7 @@ msgstr[1] "%d años"
 #: admin/src/Integrations/Headpress.php:801
 #. translators: %s: payment part, e.g. "Pix of $10.00"
 msgid "%s (paid)"
-msgstr ""
+msgstr "%s (pagado)"
 
 #: app/src/builder/actions/utils/validators.ts:48
 msgid "%s is required."
@@ -575,7 +575,7 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:756
 msgid "a Google account was linked to sign in"
-msgstr ""
+msgstr "se vinculó una cuenta de Google para iniciar sesión"
 
 #: admin/src/Api/Cloud_Client.php:1419
 msgid "A message id is required."
@@ -603,7 +603,7 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:757
 msgid "a WhatsApp number was linked to sign in"
-msgstr ""
+msgstr "se vinculó un número de WhatsApp para iniciar sesión"
 
 #: admin/src/Integrations/Flexify_Checkout.php:161
 msgid "Abandoned cart is recovered"
@@ -632,7 +632,7 @@ msgstr "Cuenta creada con éxito."
 
 #: admin/src/Integrations/Headpress.php:225
 msgid "Account email changed"
-msgstr ""
+msgstr "Correo de la cuenta cambiado"
 
 #: app/src/components/fields/CloudConnectField.vue:180
 #: app/src/components/fields/JoinotifyApiKeyField.vue:209
@@ -641,7 +641,7 @@ msgstr "Cuenta no conectada"
 
 #: admin/src/Integrations/Headpress.php:221
 msgid "Account password changed"
-msgstr ""
+msgstr "Contraseña de la cuenta cambiada"
 
 #: admin/src/Otp_Login/Auth_Flow_Service.php:216
 msgid "Account registration is currently disabled."
@@ -1071,7 +1071,7 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:667
 msgid "Allows checking specific metadata of the customer."
-msgstr ""
+msgstr "Permite comprobar metadatos específicos del cliente."
 
 #: admin/src/Integrations/Elementor.php:156
 #: admin/src/Integrations/Flexify_Checkout.php:376
@@ -1180,17 +1180,19 @@ msgstr "Cantidad"
 
 #: admin/src/Integrations/Headpress.php:450
 msgid "Amount already paid on the order."
-msgstr ""
+msgstr "Importe ya pagado del pedido."
 
 #: admin/src/Integrations/Headpress.php:453
 msgid "Amount of the last part paid."
-msgstr ""
+msgstr "Importe de la última parte pagada."
 
 #: admin/src/Integrations/Headpress.php:457
 msgid ""
 "Amount of the payment link (the whole balance when the link has no fixed "
 "amount)."
 msgstr ""
+"Importe del enlace de pago (todo el saldo cuando el enlace no tiene importe "
+"fijo)."
 
 #: admin/src/Otp_Login/Auth_Flow_Service.php:237
 msgid "An account is already registered with this email address."
@@ -1537,11 +1539,11 @@ msgstr "Baréin"
 
 #: admin/src/Integrations/Headpress.php:209
 msgid "Balance reminder"
-msgstr ""
+msgstr "Recordatorio de saldo"
 
 #: admin/src/Integrations/Headpress.php:451
 msgid "Balance still due on the order."
-msgstr ""
+msgstr "Saldo pendiente del pedido."
 
 #: admin/src/Validations/Country_Codes.php:204
 msgid "Bangladesh"
@@ -1853,7 +1855,7 @@ msgstr "Carrito abandonado"
 
 #: admin/src/Integrations/Headpress.php:233
 msgid "Cart abandoned (marketing)"
-msgstr ""
+msgstr "Carrito abandonado (marketing)"
 
 #: admin/src/Integrations/Flexify_Checkout.php:371
 msgid "Cart items"
@@ -1869,7 +1871,7 @@ msgstr "Total del carrito"
 
 #: admin/src/Integrations/Headpress.php:471
 msgid "Cart total."
-msgstr ""
+msgstr "Total del carrito."
 
 #: app/src/builder/actions/settings/WhatsappAiMessageSettings.vue:37
 msgid "Casual"
@@ -3049,7 +3051,7 @@ msgstr "Archivo del ítem actual del bucle"
 
 #: admin/src/Integrations/Headpress.php:477
 msgid "Current price of the saved product."
-msgstr ""
+msgstr "Precio actual del producto guardado."
 
 #: app/src/pages/settings/components/modals/IntegrationModalBlock.vue:59
 msgid "Custom block not available."
@@ -3120,21 +3122,23 @@ msgstr "Correo electrónico del cliente"
 
 #: admin/src/Integrations/Headpress.php:445
 msgid "Customer email."
-msgstr ""
+msgstr "Correo electrónico del cliente."
 
 #: admin/src/Integrations/Headpress.php:442
 msgid "Customer first name."
-msgstr ""
+msgstr "Nombre del cliente."
 
 #: admin/src/Integrations/Headpress.php:443
 msgid "Customer full name."
-msgstr ""
+msgstr "Nombre completo del cliente."
 
 #: admin/src/Integrations/Headpress.php:444
 msgid ""
 "Customer WhatsApp number in international format (digits only), to use as "
 "the recipient."
 msgstr ""
+"Número de WhatsApp del cliente en formato internacional (solo dígitos), "
+"para usarlo como destinatario."
 
 #: admin/src/Validations/Country_Codes.php:135
 msgid "Cyprus"
@@ -3183,11 +3187,11 @@ msgstr "Fecha y hora"
 
 #: admin/src/Integrations/Headpress.php:466
 msgid "Date and time of the change."
-msgstr ""
+msgstr "Fecha y hora del cambio."
 
 #: admin/src/Integrations/Headpress.php:458
 msgid "Date and time the payment link expires."
-msgstr ""
+msgstr "Fecha y hora en que caduca el enlace de pago."
 
 #: admin/src/Core/Helpers.php:40
 msgid "day"
@@ -4480,6 +4484,8 @@ msgid ""
 "Fires for a captured cart that was not bought, only when the shopper "
 "accepted marketing messages and did not opt out since."
 msgstr ""
+"Se activa para un carrito capturado que no se compró, solo cuando el "
+"cliente aceptó mensajes de marketing y no se dio de baja después."
 
 #: admin/src/Integrations/Headpress.php:238
 #: admin/src/Integrations/Headpress.php:242
@@ -4487,46 +4493,58 @@ msgid ""
 "Fires once per customer who saved the product and accepted marketing "
 "messages."
 msgstr ""
+"Se activa una vez por cada cliente que guardó el producto y aceptó mensajes "
+"de marketing."
 
 #: admin/src/Integrations/Headpress.php:218
 msgid "Fires once per saved card, when it expires within 30 days."
 msgstr ""
+"Se activa una vez por cada tarjeta guardada, cuando caduca en los próximos "
+"30 días."
 
 #: admin/src/Integrations/Headpress.php:222
 msgid "Fires when a customer changes or resets the account password."
-msgstr ""
+msgstr "Se activa cuando un cliente cambia o restablece la contraseña de la cuenta."
 
 #: admin/src/Integrations/Headpress.php:226
 msgid "Fires when a customer changes the account email."
-msgstr ""
+msgstr "Se activa cuando un cliente cambia el correo de la cuenta."
 
 #: admin/src/Integrations/Headpress.php:206
 msgid "Fires when a part of an order is paid and a balance is still due."
-msgstr ""
+msgstr "Se activa cuando se paga una parte de un pedido y aún queda saldo pendiente."
 
 #: admin/src/Integrations/Headpress.php:230
 msgid "Fires when a WhatsApp number or a Google account is linked to sign in."
 msgstr ""
+"Se activa cuando se vincula un número de WhatsApp o una cuenta de Google "
+"para iniciar sesión."
 
 #: admin/src/Integrations/Headpress.php:202
 msgid "Fires when an order is placed to be paid in parts (split payments)."
 msgstr ""
+"Se activa cuando se realiza un pedido para pagarlo en partes (pago "
+"dividido)."
 
 #: admin/src/Integrations/Headpress.php:246
 msgid ""
 "Fires when Headpress asks for the review of a completed order, only with a "
 "marketing opt-in."
 msgstr ""
+"Se activa cuando Headpress pide la reseña de un pedido completado, solo con "
+"consentimiento de marketing."
 
 #: admin/src/Integrations/Headpress.php:210
 msgid ""
 "Fires when Headpress reminds the customer of the balance still due on an "
 "order."
 msgstr ""
+"Se activa cuando Headpress recuerda al cliente el saldo pendiente de un "
+"pedido."
 
 #: admin/src/Integrations/Headpress.php:214
 msgid "Fires when the store sends a payment link through the WhatsApp channel."
-msgstr ""
+msgstr "Se activa cuando la tienda envía un enlace de pago por el canal de WhatsApp."
 
 #: app/src/components/workflows/PaginationControls.vue:45
 msgid "First"
@@ -4841,11 +4859,11 @@ msgstr "Ir a la configuración"
 #: admin/src/Integrations/Headpress.php:475
 #: admin/src/Integrations/Headpress.php:481
 msgid "Gold ring"
-msgstr ""
+msgstr "Anillo de oro"
 
 #: admin/src/Integrations/Headpress.php:469
 msgid "Gold ring and Silver necklace"
-msgstr ""
+msgstr "Anillo de oro y Collar de plata"
 
 #: app/src/pages/builder/BuilderPage.vue:1570
 msgid "Got it"
@@ -4939,7 +4957,7 @@ msgstr "Encabezados"
 #: admin/src/Integrations/Headpress.php:175
 #: admin/src/Integrations/Headpress.php:272
 msgid "Headpress"
-msgstr ""
+msgstr "Headpress"
 
 #: admin/src/Integrations/Elementor_Forms.php:137
 msgid "Hello {{ field_id=[FIELD_ID] }}!"
@@ -5027,7 +5045,7 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:455
 msgid "How many parts the order is split into."
-msgstr ""
+msgstr "En cuántas partes se divide el pedido."
 
 #: admin/src/Admin/Settings/Registry.php:149
 msgid ""
@@ -5561,7 +5579,7 @@ msgstr "Juan"
 
 #: admin/src/Integrations/Headpress.php:443
 msgid "John Smith"
-msgstr ""
+msgstr "Juan Pérez"
 
 #: admin/src/Integrations/Flexify_Checkout.php:324
 msgid "johndoe@email.com"
@@ -6564,15 +6582,15 @@ msgstr "Nombre"
 
 #: admin/src/Integrations/Headpress.php:470
 msgid "Name of the first product in the cart."
-msgstr ""
+msgstr "Nombre del primer producto del carrito."
 
 #: admin/src/Integrations/Headpress.php:481
 msgid "Name of the first product still to review."
-msgstr ""
+msgstr "Nombre del primer producto pendiente de reseña."
 
 #: admin/src/Integrations/Headpress.php:475
 msgid "Name of the saved product."
-msgstr ""
+msgstr "Nombre del producto guardado."
 
 #: admin/src/Api/Transport.php:185
 msgid "Name the approved WhatsApp template to send."
@@ -6584,7 +6602,7 @@ msgstr "Nombre, correo electrónico o teléfono"
 
 #: admin/src/Integrations/Headpress.php:469
 msgid "Names of the products in the cart."
-msgstr ""
+msgstr "Nombres de los productos del carrito."
 
 #: admin/src/Validations/Country_Codes.php:118
 msgid "Namibia"
@@ -7494,7 +7512,7 @@ msgstr "Meta de pedido o campo de pago (escribe la clave)"
 
 #: admin/src/Integrations/Headpress.php:448
 msgid "Order number."
-msgstr ""
+msgstr "Número del pedido."
 
 #: admin/src/Integrations/Woocommerce.php:2062
 msgid "Order paid"
@@ -7502,7 +7520,7 @@ msgstr "Pedido pagado"
 
 #: admin/src/Integrations/Headpress.php:205
 msgid "Order partially paid"
-msgstr ""
+msgstr "Pedido pagado parcialmente"
 
 #: admin/src/Integrations/Woocommerce.php:441
 msgid "Order partially refunded"
@@ -7510,7 +7528,7 @@ msgstr "Pedido parcialmente reembolsado"
 
 #: admin/src/Integrations/Headpress.php:201
 msgid "Order placed with split payment"
-msgstr ""
+msgstr "Pedido realizado con pago dividido"
 
 #: app/src/builder/actions/settings/LoopSettings.vue:34
 msgid "Order purchased items"
@@ -7535,7 +7553,7 @@ msgstr "Total del pedido"
 
 #: admin/src/Integrations/Headpress.php:449
 msgid "Order total."
-msgstr ""
+msgstr "Total del pedido."
 
 #: app/src/registries/triggerContexts.ts:23
 msgid "Orders, status changes and purchase events."
@@ -7626,7 +7644,7 @@ msgstr "Flujo padre:"
 
 #: admin/src/Integrations/Headpress.php:456
 msgid "Parts of the order in one line: method, amount and status."
-msgstr ""
+msgstr "Partes del pedido en una línea: método, importe y estado."
 
 #: app/src/builder/actions/settings/HttpRequestSettings.vue:86
 #: templates/otp-login/myaccount/form-login.php:96
@@ -7695,7 +7713,7 @@ msgstr "Pago confirmado"
 
 #: admin/src/Integrations/Headpress.php:213
 msgid "Payment link sent by WhatsApp"
-msgstr ""
+msgstr "Enlace de pago enviado por WhatsApp"
 
 #: admin/src/Integrations/Woocommerce.php:2070
 msgid "Payment method"
@@ -7703,7 +7721,7 @@ msgstr "Forma de pago"
 
 #: admin/src/Integrations/Headpress.php:454
 msgid "Payment method of the last part paid."
-msgstr ""
+msgstr "Método de pago de la última parte pagada."
 
 #: admin/src/Integrations/Wpforms.php:94
 msgid "Payment processed by PayPal"
@@ -7881,11 +7899,11 @@ msgstr "Selecciona la columna que contiene el número de teléfono."
 
 #: admin/src/Integrations/Headpress.php:454
 msgid "Pix"
-msgstr ""
+msgstr "Pix"
 
 #: admin/src/Integrations/Headpress.php:456
 msgid "Pix of $1,000.00 (paid), card of $700.00 and bank slip of $500.00"
-msgstr ""
+msgstr "Pix de 1.000,00 € (pagado), tarjeta de 700,00 € y transferencia de 500,00 €"
 
 #: admin/src/Integrations/Otp_Login.php:162
 msgid "Pixel"
@@ -8248,7 +8266,7 @@ msgstr "Remitentes registrados"
 
 #: admin/src/Integrations/Headpress.php:478
 msgid "Regular price of the saved product (before the sale)."
-msgstr ""
+msgstr "Precio normal del producto guardado (antes de la oferta)."
 
 #: admin/src/Integrations/Otp_Login.php:164
 msgid "REM"
@@ -8534,7 +8552,7 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:245
 msgid "Review requested (marketing)"
-msgstr ""
+msgstr "Reseña solicitada (marketing)"
 
 #: admin/src/Validations/Country_Codes.php:36
 msgid "Romania"
@@ -8677,15 +8695,15 @@ msgstr "Guardado — escribe otro para reemplazarlo"
 
 #: admin/src/Integrations/Headpress.php:217
 msgid "Saved card about to expire"
-msgstr ""
+msgstr "Tarjeta guardada a punto de caducar"
 
 #: admin/src/Integrations/Headpress.php:461
 msgid "Saved card brand and last digits."
-msgstr ""
+msgstr "Marca y últimos dígitos de la tarjeta guardada."
 
 #: admin/src/Integrations/Headpress.php:462
 msgid "Saved card expiry (MM/YYYY)."
-msgstr ""
+msgstr "Caducidad de la tarjeta guardada (MM/AAAA)."
 
 #: app/src/components/fields/JoinotifyApiKeyField.vue:156
 msgid "Saved Joinotify API key"
@@ -9225,6 +9243,9 @@ msgid ""
 "saved cards, account security, abandoned carts, wishlists and review "
 "requests."
 msgstr ""
+"Envía mensajes de WhatsApp para eventos de Headpress: pagos divididos, "
+"enlaces de pago, tarjetas guardadas, seguridad de la cuenta, carritos "
+"abandonados, listas de deseos y solicitudes de reseña."
 
 #: admin/src/Integrations/Elementor_Forms.php:87
 #: admin/src/Integrations/Whatsapp_Interactive.php:58
@@ -9476,7 +9497,7 @@ msgstr "Iniciar sesión"
 
 #: admin/src/Integrations/Headpress.php:229
 msgid "Sign-in method added"
-msgstr ""
+msgstr "Método de inicio de sesión añadido"
 
 #: admin/src/Cloud_Sync/Cloud_Sync.php:360
 msgid "Sign-ups and profile updates of users who have a phone number."
@@ -9679,11 +9700,11 @@ msgstr ""
 
 #: admin/src/Integrations/Headpress.php:476
 msgid "Storefront link of the saved product."
-msgstr ""
+msgstr "Enlace de la tienda al producto guardado."
 
 #: admin/src/Integrations/Headpress.php:472
 msgid "Storefront link that restores the cart."
-msgstr ""
+msgstr "Enlace de la tienda que restaura el carrito."
 
 #: admin/src/Integrations/Headpress.php:452
 msgid ""
@@ -9691,10 +9712,13 @@ msgid ""
 "template URL button, remove the base: {{ headpress_payment_url | "
 "remove:\"https://example.com/pay/\" }}."
 msgstr ""
+"Enlace de la tienda para pagar el saldo (el enlace de pago activo). Para un "
+"botón de URL de plantilla, quita la base: {{ headpress_payment_url | "
+"remove:\"https://example.com/pay/\" }}."
 
 #: admin/src/Integrations/Headpress.php:482
 msgid "Storefront link to review the first product still to review."
-msgstr ""
+msgstr "Enlace de la tienda para reseñar el primer producto pendiente de reseña."
 
 #: app/src/builder/actions/definitions/resendEmail.ts:66
 #: app/src/builder/actions/settings/ResendEmailSettings.vue:42
@@ -10088,12 +10112,12 @@ msgstr ""
 #: admin/src/Integrations/Headpress.php:752
 #. translators: %s: new account email, masked
 msgid "the account email is now %s"
-msgstr ""
+msgstr "el correo de la cuenta ahora es %s"
 
 #: admin/src/Integrations/Headpress.php:752
 #. translators: %s: new account email, masked
 msgid "the account email was changed"
-msgstr ""
+msgstr "se cambió el correo de la cuenta"
 
 #: admin/src/Api/Webhooks.php:787
 msgid ""
@@ -10498,7 +10522,7 @@ msgstr ""
 #: admin/src/Integrations/Headpress.php:465
 #: admin/src/Integrations/Headpress.php:746
 msgid "the password was changed"
-msgstr ""
+msgstr "se cambió la contraseña"
 
 #: app/src/pages/settings/components/cards/DeliveryReportsPanel.vue:82
 msgid ""
@@ -12286,7 +12310,7 @@ msgstr "Ver flujos de trabajo"
 
 #: admin/src/Integrations/Headpress.php:461
 msgid "Visa ending in 4242"
-msgstr ""
+msgstr "Visa terminada en 4242"
 
 #: admin/src/Builder/Messages.php:127
 #. translators: 1: delay amount, 2: time unit (minutes, hours, days)
@@ -12423,7 +12447,7 @@ msgstr "Sáhara Occidental"
 
 #: admin/src/Integrations/Headpress.php:465
 msgid "What changed in the account, as a short sentence."
-msgstr ""
+msgstr "Qué cambió en la cuenta, en una frase corta."
 
 #: app/src/pages/settings/components/sections/GeneralSettingsSection.vue:66
 msgid "What is sent"
@@ -12688,11 +12712,11 @@ msgstr "será eliminado permanentemente."
 
 #: admin/src/Integrations/Headpress.php:241
 msgid "Wishlist product back in stock (marketing)"
-msgstr ""
+msgstr "Producto de la lista de deseos de nuevo en stock (marketing)"
 
 #: admin/src/Integrations/Headpress.php:237
 msgid "Wishlist product on sale (marketing)"
-msgstr ""
+msgstr "Producto de la lista de deseos en oferta (marketing)"
 
 #: app/src/components/fields/CloudSyncStatusField.vue:60
 msgid "with an invalid phone number"
